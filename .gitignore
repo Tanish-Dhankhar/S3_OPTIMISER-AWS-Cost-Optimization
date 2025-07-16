@@ -1,0 +1,21 @@
+
+
+
+# .gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+
+# VS Code
+.vscode/
+
+
+/.venv
+/dump
+/logs
+test.py

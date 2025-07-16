@@ -1,0 +1,181 @@
+{
+  "service_name": "Amazon Relational Database Service",
+  "data_type": "service_tag_Environment",
+  "analysis_period": "10_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 10,
+    "start_date": "2025-07-06",
+    "end_date": "2025-07-16",
+    "description": "10 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945900052,
+      "unblended_cost": 1.4945900052,
+      "usage_quantity": 73.9356820955,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309759992,
+      "unblended_cost": 7.3309759992,
+      "usage_quantity": 25.6130862638,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945936493,
+      "unblended_cost": 1.4945936493,
+      "usage_quantity": 73.9357683975,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309773497,
+      "unblended_cost": 7.3309773497,
+      "usage_quantity": 25.6131166292,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945886423,
+      "unblended_cost": 1.4945886423,
+      "usage_quantity": 73.9356610278,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309774265,
+      "unblended_cost": 7.3309774265,
+      "usage_quantity": 25.6131183992,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945907382,
+      "unblended_cost": 1.4945907382,
+      "usage_quantity": 73.9357074586,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309788532,
+      "unblended_cost": 7.3309788532,
+      "usage_quantity": 25.6131491164,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945909233,
+      "unblended_cost": 1.4945909233,
+      "usage_quantity": 73.9357108058,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309808022,
+      "unblended_cost": 7.3309808022,
+      "usage_quantity": 25.6131845059,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945934839,
+      "unblended_cost": 1.4945934839,
+      "usage_quantity": 73.9357544602,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309895419,
+      "unblended_cost": 7.3309895419,
+      "usage_quantity": 25.6133829764,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945931656,
+      "unblended_cost": 1.4945931656,
+      "usage_quantity": 73.9357466033,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309758209,
+      "unblended_cost": 7.3309758209,
+      "usage_quantity": 25.6130816822,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.494591688,
+      "unblended_cost": 1.494591688,
+      "usage_quantity": 73.9357137612,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309755471,
+      "unblended_cost": 7.3309755471,
+      "usage_quantity": 25.6130750798,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.4945947201,
+      "unblended_cost": 1.4945947201,
+      "usage_quantity": 73.9357799917,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 7.3309753941,
+      "unblended_cost": 7.3309753941,
+      "usage_quantity": 25.6130723898,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.2454951691,
+      "unblended_cost": 1.2454951691,
+      "usage_quantity": 61.6131481195,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 6.1091494115,
+      "unblended_cost": 6.1091494115,
+      "usage_quantity": 21.3442926297,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 86.78477833129999,
+    "total_usage": 978.8972323934998,
+    "avg_period_cost": 4.339238916565,
+    "peak_usage": 73.9357799917,
+    "cost_trend": "stable"
+  }
+}

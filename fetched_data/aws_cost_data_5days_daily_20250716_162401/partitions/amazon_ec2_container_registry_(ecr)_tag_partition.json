@@ -1,0 +1,101 @@
+{
+  "service_name": "Amazon EC2 Container Registry (ECR)",
+  "data_type": "service_tag_Environment",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.1840656152,
+      "unblended_cost": 1.1840656152,
+      "usage_quantity": 11.8406561184,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.1524459936,
+      "unblended_cost": 0.1524459936,
+      "usage_quantity": 1.5244599192,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.1840656152,
+      "unblended_cost": 1.1840656152,
+      "usage_quantity": 11.8406561184,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.1524459936,
+      "unblended_cost": 0.1524459936,
+      "usage_quantity": 1.5244599192,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.1840656152,
+      "unblended_cost": 1.1840656152,
+      "usage_quantity": 11.8406561184,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.1524459936,
+      "unblended_cost": 0.1524459936,
+      "usage_quantity": 1.5244599192,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.1840656152,
+      "unblended_cost": 1.1840656152,
+      "usage_quantity": 11.8406561184,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.1524459936,
+      "unblended_cost": 0.1524459936,
+      "usage_quantity": 1.5244599192,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 1.0360574133,
+      "unblended_cost": 1.0360574133,
+      "usage_quantity": 10.3605741036,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.1333902444,
+      "unblended_cost": 0.1333902444,
+      "usage_quantity": 1.3339024293,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 6.515494092899999,
+    "total_usage": 65.1549406833,
+    "avg_period_cost": 0.6515494092899999,
+    "peak_usage": 11.8406561184,
+    "cost_trend": "decreasing"
+  }
+}

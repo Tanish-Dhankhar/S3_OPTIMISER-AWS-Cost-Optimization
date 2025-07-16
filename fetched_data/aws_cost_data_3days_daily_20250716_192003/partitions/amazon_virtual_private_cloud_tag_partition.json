@@ -1,0 +1,69 @@
+{
+  "service_name": "Amazon Virtual Private Cloud",
+  "data_type": "service_tag_Environment",
+  "analysis_period": "3_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 11.88,
+      "unblended_cost": 11.88,
+      "usage_quantity": 2376.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 11.88,
+      "unblended_cost": 11.88,
+      "usage_quantity": 2376.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 10.025,
+      "unblended_cost": 10.025,
+      "usage_quantity": 2005.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.1,
+      "unblended_cost": 0.1,
+      "usage_quantity": 20.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 34.12500000000001,
+    "total_usage": 6825.0,
+    "avg_period_cost": 5.687500000000001,
+    "peak_usage": 2376.0,
+    "cost_trend": "decreasing"
+  }
+}

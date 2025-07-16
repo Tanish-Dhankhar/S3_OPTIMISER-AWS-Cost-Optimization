@@ -1,0 +1,341 @@
+{
+  "service_name": "EC2 - Other",
+  "data_type": "service_region",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "ap-south-1",
+      "blended_cost": 0.5151180177,
+      "unblended_cost": 0.5151187802,
+      "usage_quantity": 54.1609735659,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.2209581277,
+      "unblended_cost": 0.2209581303,
+      "usage_quantity": 26.4009624658,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "eu-central-1",
+      "blended_cost": 1.3762131789,
+      "unblended_cost": 1.3762131789,
+      "usage_quantity": 25.0968569686,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "eu-west-1",
+      "blended_cost": 0.3487389747,
+      "unblended_cost": 0.3487389747,
+      "usage_quantity": 52.6056536477,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "eu-west-2",
+      "blended_cost": 0.1497273131,
+      "unblended_cost": 0.1497273131,
+      "usage_quantity": 25.6179024187,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 10.0057117689,
+      "unblended_cost": 10.005711875,
+      "usage_quantity": 471.9026038088,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "us-east-2",
+      "blended_cost": 0.1484179659,
+      "unblended_cost": 0.1484179706,
+      "usage_quantity": 1.6805141492,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 5.9903716577,
+      "unblended_cost": 5.9903736343,
+      "usage_quantity": 115.7150167787,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "ap-south-1",
+      "blended_cost": 0.5149045762,
+      "unblended_cost": 0.5149048121,
+      "usage_quantity": 54.1414623797,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.2203066388,
+      "unblended_cost": 0.2203066436,
+      "usage_quantity": 26.3968234825,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "eu-central-1",
+      "blended_cost": 1.3762132273,
+      "unblended_cost": 1.3762132273,
+      "usage_quantity": 25.0969189211,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "eu-west-1",
+      "blended_cost": 0.4459567188,
+      "unblended_cost": 0.4459567188,
+      "usage_quantity": 54.5409784838,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "eu-west-2",
+      "blended_cost": 0.149708274,
+      "unblended_cost": 0.149708274,
+      "usage_quantity": 25.6159908932,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 5.757306705,
+      "unblended_cost": 5.7573067592,
+      "usage_quantity": 275.4494510791,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "us-east-2",
+      "blended_cost": 0.1484180136,
+      "unblended_cost": 0.1484180183,
+      "usage_quantity": 1.6805145607,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 5.9903534065,
+      "unblended_cost": 5.9903546295,
+      "usage_quantity": 115.7132243853,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "ap-south-1",
+      "blended_cost": 0.5149042976,
+      "unblended_cost": 0.5149045334,
+      "usage_quantity": 54.1412282741,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.2203069453,
+      "unblended_cost": 0.2203069498,
+      "usage_quantity": 26.3963265592,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "eu-central-1",
+      "blended_cost": 1.3762132268,
+      "unblended_cost": 1.3762132268,
+      "usage_quantity": 25.0967956068,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "eu-west-1",
+      "blended_cost": 0.4459423877,
+      "unblended_cost": 0.4459423877,
+      "usage_quantity": 54.5392570541,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "eu-west-2",
+      "blended_cost": 0.1497082452,
+      "unblended_cost": 0.1497082452,
+      "usage_quantity": 25.6159948755,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 5.0613811774,
+      "unblended_cost": 5.061381223,
+      "usage_quantity": 243.9174668407,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "us-east-2",
+      "blended_cost": 0.1484179156,
+      "unblended_cost": 0.1484179202,
+      "usage_quantity": 1.6805086199,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 5.9903533837,
+      "unblended_cost": 5.9903546022,
+      "usage_quantity": 115.7129871152,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "ap-south-1",
+      "blended_cost": 0.5148787372,
+      "unblended_cost": 0.5148788834,
+      "usage_quantity": 54.1382995244,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.2203070363,
+      "unblended_cost": 0.22030704,
+      "usage_quantity": 26.3955255619,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "eu-central-1",
+      "blended_cost": 1.3762131244,
+      "unblended_cost": 1.3762131244,
+      "usage_quantity": 25.0969203229,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "eu-west-1",
+      "blended_cost": 0.4458825757,
+      "unblended_cost": 0.4458825757,
+      "usage_quantity": 54.5333087348,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "eu-west-2",
+      "blended_cost": 0.1497082877,
+      "unblended_cost": 0.1497082877,
+      "usage_quantity": 25.6159933547,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 4.7225830123,
+      "unblended_cost": 4.7225830542,
+      "usage_quantity": 228.2044971138,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "us-east-2",
+      "blended_cost": 0.1484180981,
+      "unblended_cost": 0.1484181028,
+      "usage_quantity": 1.6805228039,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 5.9903530944,
+      "unblended_cost": 5.990354316,
+      "usage_quantity": 115.7132945987,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "ap-south-1",
+      "blended_cost": 0.3257667907,
+      "unblended_cost": 0.3257670944,
+      "usage_quantity": 45.4012572411,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.1656940335,
+      "unblended_cost": 0.1656940449,
+      "usage_quantity": 22.822197741,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "eu-central-1",
+      "blended_cost": 1.1881598516,
+      "unblended_cost": 1.1881598516,
+      "usage_quantity": 21.8226612639,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "eu-west-1",
+      "blended_cost": 0.1760739499,
+      "unblended_cost": 0.1760739499,
+      "usage_quantity": 43.840287708,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "eu-west-2",
+      "blended_cost": 0.1122917095,
+      "unblended_cost": 0.1122917095,
+      "usage_quantity": 22.2130370691,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 4.1060446214,
+      "unblended_cost": 4.1060446587,
+      "usage_quantity": 200.7923124622,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "us-east-2",
+      "blended_cost": 0.1114150878,
+      "unblended_cost": 0.1114151066,
+      "usage_quantity": 1.2705392401,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 4.9632659297,
+      "unblended_cost": 4.9632708734,
+      "usage_quantity": 97.9737417684,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 71.9827080843,
+    "total_usage": 2886.4308094432,
+    "avg_period_cost": 1.7995677021075,
+    "peak_usage": 471.9026038088,
+    "cost_trend": "stable"
+  }
+}

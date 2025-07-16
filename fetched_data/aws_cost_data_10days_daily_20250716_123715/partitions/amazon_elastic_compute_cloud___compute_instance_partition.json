@@ -1,0 +1,741 @@
+{
+  "service_name": "Amazon Elastic Compute Cloud - Compute",
+  "data_type": "service_instance",
+  "analysis_period": "10_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 10,
+    "start_date": "2025-07-06",
+    "end_date": "2025-07-16",
+    "description": "10 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.0869447133,
+      "unblended_cost": 0.0869478546,
+      "usage_quantity": 82.9049579809,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.0914230295,
+      "unblended_cost": 0.0914336749,
+      "usage_quantity": 86.3144727412,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.094467696,
+      "unblended_cost": 0.0944989384,
+      "usage_quantity": 83.8389430031,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.1023886364,
+      "unblended_cost": 0.102457847,
+      "usage_quantity": 109.6173115504,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.0855574449,
+      "unblended_cost": 0.0856055634,
+      "usage_quantity": 89.4012363654,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.0847248596,
+      "unblended_cost": 0.0847958728,
+      "usage_quantity": 77.7682848394,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.085433496,
+      "unblended_cost": 0.085435027,
+      "usage_quantity": 73.1603526411,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.0794332406,
+      "unblended_cost": 0.0794346969,
+      "usage_quantity": 53.9821922723,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.094582081,
+      "unblended_cost": 0.0946077867,
+      "usage_quantity": 50.6546168029,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 40.92,
+      "unblended_cost": 40.92,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.5568,
+      "unblended_cost": 0.5568,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 2.1696,
+      "unblended_cost": 2.1696,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.0804778138,
+      "unblended_cost": 0.080495871,
+      "usage_quantity": 49.7296558972,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "c4.4xlarge",
+      "blended_cost": 35.805,
+      "unblended_cost": 35.805,
+      "usage_quantity": 42.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "c5a.2xlarge",
+      "blended_cost": 6.468,
+      "unblended_cost": 6.468,
+      "usage_quantity": 21.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "c6a.large",
+      "blended_cost": 1.9089,
+      "unblended_cost": 1.9089,
+      "usage_quantity": 21.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "t2.medium",
+      "blended_cost": 0.9744,
+      "unblended_cost": 0.9744,
+      "usage_quantity": 21.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "t2.micro",
+      "blended_cost": 0.4756,
+      "unblended_cost": 0.4756,
+      "usage_quantity": 41.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "t3.medium",
+      "blended_cost": 1.8959933232,
+      "unblended_cost": 1.8959933232,
+      "usage_quantity": 41.947222,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "t3.xlarge",
+      "blended_cost": 4.3982987136,
+      "unblended_cost": 4.3982987136,
+      "usage_quantity": 20.825278,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "t3a.medium",
+      "blended_cost": 1.5416,
+      "unblended_cost": 1.5416,
+      "usage_quantity": 41.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 605.2180250479,
+    "total_usage": 3599.144524093899,
+    "avg_period_cost": 6.724644722754444,
+    "peak_usage": 109.6173115504,
+    "cost_trend": "stable"
+  }
+}

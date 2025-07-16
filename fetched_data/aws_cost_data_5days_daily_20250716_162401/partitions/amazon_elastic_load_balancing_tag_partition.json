@@ -1,0 +1,101 @@
+{
+  "service_name": "Amazon Elastic Load Balancing",
+  "data_type": "service_tag_Environment",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 18.60064022,
+      "unblended_cost": 18.600689141,
+      "usage_quantity": 770.1411825169,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.54,
+      "unblended_cost": 0.54,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 18.5883524524,
+      "unblended_cost": 18.58839012,
+      "usage_quantity": 769.7141770583,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.54,
+      "unblended_cost": 0.54,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 18.5926119375,
+      "unblended_cost": 18.5926703443,
+      "usage_quantity": 769.9219693913,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.54,
+      "unblended_cost": 0.54,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 18.6045897688,
+      "unblended_cost": 18.6046708929,
+      "usage_quantity": 770.0685186268,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.54,
+      "unblended_cost": 0.54,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$",
+      "blended_cost": 16.296926631,
+      "unblended_cost": 16.2970181263,
+      "usage_quantity": 674.5547584614,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Environment$stage",
+      "blended_cost": 0.4725,
+      "unblended_cost": 0.4725,
+      "usage_quantity": 21.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 93.31562100970001,
+    "total_usage": 3871.4006060547003,
+    "avg_period_cost": 9.33156210097,
+    "peak_usage": 770.1411825169,
+    "cost_trend": "decreasing"
+  }
+}

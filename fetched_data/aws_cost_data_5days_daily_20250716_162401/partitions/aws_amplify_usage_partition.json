@@ -1,0 +1,45 @@
+{
+  "service_name": "AWS Amplify",
+  "data_type": "service_usage",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUC1-DataTransferOut",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 6.11274e-05,
+      "usage_unit": "GigaBytes"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUC1-DataTransferOut",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 4.4331e-06,
+      "usage_unit": "GigaBytes"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-DataTransferOut",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1.5964e-06,
+      "usage_unit": "GigaBytes"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.0,
+    "total_usage": 6.71569e-05,
+    "avg_period_cost": 0.0,
+    "peak_usage": 6.11274e-05,
+    "cost_trend": "stable"
+  }
+}

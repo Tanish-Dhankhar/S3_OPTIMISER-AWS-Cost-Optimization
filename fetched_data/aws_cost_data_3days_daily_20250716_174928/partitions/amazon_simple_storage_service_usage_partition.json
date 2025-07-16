@@ -1,0 +1,461 @@
+{
+  "service_name": "Amazon Simple Storage Service",
+  "data_type": "service_usage",
+  "analysis_period": "3_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APN1-TimedStorage-ByteHrs",
+      "blended_cost": 1.2e-08,
+      "unblended_cost": 1.2e-08,
+      "usage_quantity": 4.793e-07,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-Requests-Tier1",
+      "blended_cost": 0.003295,
+      "unblended_cost": 0.003295,
+      "usage_quantity": 659.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-Requests-Tier2",
+      "blended_cost": 0.0007908,
+      "unblended_cost": 0.0007908,
+      "usage_quantity": 1977.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-TimedStorage-ByteHrs",
+      "blended_cost": 1.8314e-05,
+      "unblended_cost": 1.8314e-05,
+      "usage_quantity": 0.0007325612,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-EU-AWS-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0042152731,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-EU-AWS-Out-Bytes",
+      "blended_cost": 0.0003625135,
+      "unblended_cost": 0.0003625135,
+      "usage_quantity": 0.0042152731,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-Requests-Tier1",
+      "blended_cost": 5e-06,
+      "unblended_cost": 5e-06,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-Requests-Tier2",
+      "blended_cost": 4e-07,
+      "unblended_cost": 4e-07,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-TimedStorage-ByteHrs",
+      "blended_cost": 0.0010379413,
+      "unblended_cost": 0.0010379413,
+      "usage_quantity": 0.0415176513,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.0005447606,
+      "unblended_cost": 0.0005447606,
+      "usage_quantity": 0.0060528954,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-TimedStorage-ByteHrs",
+      "blended_cost": 2e-10,
+      "unblended_cost": 2e-10,
+      "usage_quantity": 7.4e-09,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0001167236,
+      "unblended_cost": 0.0001167236,
+      "usage_quantity": 0.0047642237,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Global-Bucket-Hrs-FreeTier",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.025537634,
+      "usage_unit": "Bucket-Mo"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "Requests-Tier2",
+      "blended_cost": 3.2e-06,
+      "unblended_cost": 3.2e-06,
+      "usage_quantity": 8.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.0025641309,
+      "unblended_cost": 0.0025641309,
+      "usage_quantity": 0.1114839524,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 5.5889e-06,
+      "unblended_cost": 5.5889e-06,
+      "usage_quantity": 6.20987e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-Requests-Tier1",
+      "blended_cost": 5e-06,
+      "unblended_cost": 5e-06,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 0.0053898151,
+      "unblended_cost": 0.0053898151,
+      "usage_quantity": 0.2343397901,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APN1-TimedStorage-ByteHrs",
+      "blended_cost": 1.2e-08,
+      "unblended_cost": 1.2e-08,
+      "usage_quantity": 4.793e-07,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-Requests-Tier1",
+      "blended_cost": 0.00324,
+      "unblended_cost": 0.00324,
+      "usage_quantity": 648.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-Requests-Tier2",
+      "blended_cost": 0.0007776,
+      "unblended_cost": 0.0007776,
+      "usage_quantity": 1944.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-TimedStorage-ByteHrs",
+      "blended_cost": 1.8653e-05,
+      "unblended_cost": 1.8653e-05,
+      "usage_quantity": 0.0007461218,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 8.5064e-06,
+      "unblended_cost": 8.5444e-06,
+      "usage_quantity": 7.81733e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-EU-AWS-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 6.85435e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-Requests-Tier1",
+      "blended_cost": 1e-05,
+      "unblended_cost": 1e-05,
+      "usage_quantity": 2.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-Requests-Tier2",
+      "blended_cost": 2.8e-06,
+      "unblended_cost": 2.8e-06,
+      "usage_quantity": 7.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-TimedStorage-ByteHrs",
+      "blended_cost": 0.0010413407,
+      "unblended_cost": 0.0010413407,
+      "usage_quantity": 0.0416536309,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 3.862e-07,
+      "unblended_cost": 3.862e-07,
+      "usage_quantity": 4.2916e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-TimedStorage-ByteHrs",
+      "blended_cost": 2e-10,
+      "unblended_cost": 2e-10,
+      "usage_quantity": 7.4e-09,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUC1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0001167236,
+      "unblended_cost": 0.0001167236,
+      "usage_quantity": 0.0047642237,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Global-Bucket-Hrs-FreeTier",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.025537634,
+      "usage_unit": "Bucket-Mo"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "Requests-Tier1",
+      "blended_cost": 1e-05,
+      "unblended_cost": 1e-05,
+      "usage_quantity": 2.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.0025641309,
+      "unblended_cost": 0.0025641309,
+      "usage_quantity": 0.1114839524,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 5.5889e-06,
+      "unblended_cost": 5.5889e-06,
+      "usage_quantity": 6.20987e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-Requests-Tier1",
+      "blended_cost": 5e-06,
+      "unblended_cost": 5e-06,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-Requests-Tier2",
+      "blended_cost": 4e-07,
+      "unblended_cost": 4e-07,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 0.0053898151,
+      "unblended_cost": 0.0053898151,
+      "usage_quantity": 0.2343397901,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APN1-TimedStorage-ByteHrs",
+      "blended_cost": 1.2e-08,
+      "unblended_cost": 1.2e-08,
+      "usage_quantity": 4.793e-07,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-Requests-Tier1",
+      "blended_cost": 0.002945,
+      "unblended_cost": 0.002945,
+      "usage_quantity": 589.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-Requests-Tier2",
+      "blended_cost": 0.0007068,
+      "unblended_cost": 0.0007068,
+      "usage_quantity": 1767.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-TimedStorage-ByteHrs",
+      "blended_cost": 1.90087e-05,
+      "unblended_cost": 1.90087e-05,
+      "usage_quantity": 0.0007603491,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 8.291e-07,
+      "unblended_cost": 8.329e-07,
+      "usage_quantity": 7.62e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-EU-AWS-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0035926076,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-Requests-Tier1",
+      "blended_cost": 5e-06,
+      "unblended_cost": 5e-06,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-Requests-Tier2",
+      "blended_cost": 1.2e-06,
+      "unblended_cost": 1.2e-06,
+      "usage_quantity": 3.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-TimedStorage-ByteHrs",
+      "blended_cost": 0.0010413962,
+      "unblended_cost": 0.0010413962,
+      "usage_quantity": 0.0416558486,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.0001084916,
+      "unblended_cost": 0.0001084916,
+      "usage_quantity": 0.001205462,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-TimedStorage-ByteHrs",
+      "blended_cost": 2e-10,
+      "unblended_cost": 2e-10,
+      "usage_quantity": 7.4e-09,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUC1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0001167236,
+      "unblended_cost": 0.0001167236,
+      "usage_quantity": 0.0047642237,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "Requests-Tier2",
+      "blended_cost": 4e-07,
+      "unblended_cost": 4e-07,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.0025641309,
+      "unblended_cost": 0.0025641309,
+      "usage_quantity": 0.1114839524,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 5.5889e-06,
+      "unblended_cost": 5.5889e-06,
+      "usage_quantity": 6.20987e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-Requests-Tier1",
+      "blended_cost": 5e-06,
+      "unblended_cost": 5e-06,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-Requests-Tier2",
+      "blended_cost": 4e-07,
+      "unblended_cost": 4e-07,
+      "usage_quantity": 1.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 0.0053898151,
+      "unblended_cost": 0.0053898151,
+      "usage_quantity": 0.2343397901,
+      "usage_unit": "GB-Month"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.04023995340000001,
+    "total_usage": 7616.2495332253,
+    "avg_period_cost": 0.0007316355163636365,
+    "peak_usage": 1977.0,
+    "cost_trend": "stable"
+  }
+}

@@ -1,0 +1,1485 @@
+{
+  "service_name": "Amazon Elastic Compute Cloud - Compute",
+  "data_type": "service_usage",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS1-BoxUsage:t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0038585179,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 4.63249e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0033861428,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS1-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0017301742,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-BoxUsage:c4.4xlarge",
+      "blended_cost": 19.2,
+      "unblended_cost": 19.2,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-BoxUsage:t3.medium",
+      "blended_cost": 1.0752,
+      "unblended_cost": 1.0752,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.3651971677,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0005643471,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 18.893973124,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0159673157,
+      "unblended_cost": 0.0160383289,
+      "usage_quantity": 0.1467367753,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "BoxUsage:c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "BoxUsage:t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 55.8586921289,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.0669340526,
+      "unblended_cost": 0.0669340526,
+      "usage_quantity": 0.7437116841,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-BoxUsage:c4.4xlarge",
+      "blended_cost": 21.72,
+      "unblended_cost": 21.72,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-BoxUsage:t3.medium",
+      "blended_cost": 1.0944,
+      "unblended_cost": 1.0944,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230873,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.7456e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1.0824364578,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0015929835,
+      "unblended_cost": 0.0015929835,
+      "usage_quantity": 0.0176998106,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUC1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.000835635,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUC1-DataTransfer-Out-Bytes",
+      "blended_cost": 4.766e-07,
+      "unblended_cost": 4.766e-07,
+      "usage_quantity": 5.2904e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUW2-BoxUsage:c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUW2-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0038460148,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUW2-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 6.7921e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0023194874,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUW2-DataTransfer-Out-Bytes",
+      "blended_cost": 1.20681e-05,
+      "unblended_cost": 1.20681e-05,
+      "usage_quantity": 0.0001340868,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.3767770054,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2501400576,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE2-BoxUsage:t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE2-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0045191403,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE2-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.34665e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0030526718,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE2-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0001083893,
+      "unblended_cost": 0.0001083893,
+      "usage_quantity": 0.0012043251,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USW2-BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0060449076,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0001095738,
+      "unblended_cost": 0.0001095738,
+      "usage_quantity": 0.0012174704,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS1-BoxUsage:t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.50954e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 5.3197e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0041432304,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS1-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0025516399,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-BoxUsage:c4.4xlarge",
+      "blended_cost": 19.2,
+      "unblended_cost": 19.2,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-BoxUsage:t3.medium",
+      "blended_cost": 1.0752,
+      "unblended_cost": 1.0752,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230892,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6487e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.00154616,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0003443123,
+      "unblended_cost": 0.0003458433,
+      "usage_quantity": 0.0031641718,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "BoxUsage:c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "BoxUsage:t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 63.2147116617,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.0828084101,
+      "unblended_cost": 0.0828084101,
+      "usage_quantity": 0.9200934488,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-BoxUsage:c4.4xlarge",
+      "blended_cost": 21.72,
+      "unblended_cost": 21.72,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-BoxUsage:t3.medium",
+      "blended_cost": 1.0944,
+      "unblended_cost": 1.0944,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.3540363563,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0006595664,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 7.9356510073,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0020602163,
+      "unblended_cost": 0.0020602163,
+      "usage_quantity": 0.0228912908,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUC1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0011640759,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUC1-DataTransfer-Out-Bytes",
+      "blended_cost": 5.601e-07,
+      "unblended_cost": 5.601e-07,
+      "usage_quantity": 6.2214e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUW2-BoxUsage:c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.002209564,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUW2-DataTransfer-Out-Bytes",
+      "blended_cost": 9.1077e-06,
+      "unblended_cost": 9.1077e-06,
+      "usage_quantity": 0.000101196,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.4106093495,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2753235445,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE2-BoxUsage:t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0036664529,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE2-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0001801437,
+      "unblended_cost": 0.0001801437,
+      "usage_quantity": 0.0020015939,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USW2-BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0053243486,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 3.07458e-05,
+      "unblended_cost": 3.07458e-05,
+      "usage_quantity": 0.000341608,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-BoxUsage:t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.49688e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 5.3197e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0024405301,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0020139543,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-BoxUsage:c4.4xlarge",
+      "blended_cost": 19.2,
+      "unblended_cost": 19.2,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-BoxUsage:t3.medium",
+      "blended_cost": 1.0752,
+      "unblended_cost": 1.0752,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230892,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6487e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0014111937,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0003273227,
+      "unblended_cost": 0.000328779,
+      "usage_quantity": 0.0030080489,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "BoxUsage:c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "BoxUsage:t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 52.3983853445,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.078481856,
+      "unblended_cost": 0.078481856,
+      "usage_quantity": 0.8720206268,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-BoxUsage:c4.4xlarge",
+      "blended_cost": 21.72,
+      "unblended_cost": 21.72,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-BoxUsage:t3.medium",
+      "blended_cost": 1.0944,
+      "unblended_cost": 1.0944,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230389,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6002e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0028151857,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0004498526,
+      "unblended_cost": 0.0004498526,
+      "usage_quantity": 0.0049983613,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0009111787,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-DataTransfer-Out-Bytes",
+      "blended_cost": 5.604e-07,
+      "unblended_cost": 5.604e-07,
+      "usage_quantity": 6.2217e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUW2-BoxUsage:c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0007120804,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUW2-DataTransfer-Out-Bytes",
+      "blended_cost": 1.22576e-05,
+      "unblended_cost": 1.22576e-05,
+      "usage_quantity": 0.0001361965,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.4105687431,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2752994691,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE2-BoxUsage:t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0006544045,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE2-DataTransfer-Out-Bytes",
+      "blended_cost": 4.12161e-05,
+      "unblended_cost": 4.12161e-05,
+      "usage_quantity": 0.000457959,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0047358403,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0001201752,
+      "unblended_cost": 0.0001201752,
+      "usage_quantity": 0.0013352682,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-BoxUsage:t3.xlarge",
+      "blended_cost": 5.0688,
+      "unblended_cost": 5.0688,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0125391455,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 7.90554e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0084582243,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0094198014,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-BoxUsage:c4.4xlarge",
+      "blended_cost": 19.2,
+      "unblended_cost": 19.2,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-BoxUsage:t3.medium",
+      "blended_cost": 1.0752,
+      "unblended_cost": 1.0752,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230408,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6972e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.7303109673,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0057797263,
+      "unblended_cost": 0.005805432,
+      "usage_quantity": 0.0531146636,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "BoxUsage:c5a.2xlarge",
+      "blended_cost": 7.392,
+      "unblended_cost": 7.392,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "BoxUsage:t3a.medium",
+      "blended_cost": 1.8048,
+      "unblended_cost": 1.8048,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 47.1290849892,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.0849846835,
+      "unblended_cost": 0.0849846835,
+      "usage_quantity": 0.944274256,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-APS3-AWS-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1.4754e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-APS3-AWS-Out-Bytes",
+      "blended_cost": 1.4799e-06,
+      "unblended_cost": 1.4799e-06,
+      "usage_quantity": 7.39973e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-BoxUsage:c4.4xlarge",
+      "blended_cost": 21.72,
+      "unblended_cost": 21.72,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-BoxUsage:t3.medium",
+      "blended_cost": 1.0944,
+      "unblended_cost": 1.0944,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230389,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6002e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1.0131651096,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0035583638,
+      "unblended_cost": 0.0035583638,
+      "usage_quantity": 0.0395373781,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUC1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0007878356,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUC1-DataTransfer-Out-Bytes",
+      "blended_cost": 3.825e-07,
+      "unblended_cost": 3.825e-07,
+      "usage_quantity": 4.2471e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUW2-BoxUsage:c6a.large",
+      "blended_cost": 2.1816,
+      "unblended_cost": 2.1816,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0151234583,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUW2-DataTransfer-Out-Bytes",
+      "blended_cost": 1.34863e-05,
+      "unblended_cost": 1.34863e-05,
+      "usage_quantity": 0.000149846,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.4105463661,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.275279222,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE2-BoxUsage:t2.medium",
+      "blended_cost": 1.1136,
+      "unblended_cost": 1.1136,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0041406902,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE2-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0002159648,
+      "unblended_cost": 0.0002159648,
+      "usage_quantity": 0.0023996044,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-BoxUsage:t2.micro",
+      "blended_cost": 0.2784,
+      "unblended_cost": 0.2784,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0055507803,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 2.79939e-05,
+      "unblended_cost": 2.79939e-05,
+      "usage_quantity": 0.0003110341,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-BoxUsage:t3.xlarge",
+      "blended_cost": 4.3982987136,
+      "unblended_cost": 4.3982987136,
+      "usage_quantity": 20.825278,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1.24993e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6599e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0040733432,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0032755248,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-BoxUsage:c4.4xlarge",
+      "blended_cost": 16.8,
+      "unblended_cost": 16.8,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-BoxUsage:t3.medium",
+      "blended_cost": 0.9408,
+      "unblended_cost": 0.9408,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230408,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6003e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.4693382489,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS3-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0040600268,
+      "unblended_cost": 0.004078084,
+      "usage_quantity": 0.0373109259,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "BoxUsage:c5a.2xlarge",
+      "blended_cost": 6.468,
+      "unblended_cost": 6.468,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "BoxUsage:t2.micro",
+      "blended_cost": 0.232,
+      "unblended_cost": 0.232,
+      "usage_quantity": 20.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "BoxUsage:t3a.medium",
+      "blended_cost": 1.5416,
+      "unblended_cost": 1.5416,
+      "usage_quantity": 41.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 43.0454269749,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 0.0728494523,
+      "unblended_cost": 0.0728494523,
+      "usage_quantity": 0.8094383436,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-APS3-AWS-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.91038e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-APS3-AWS-Out-Bytes",
+      "blended_cost": 7.46406e-05,
+      "unblended_cost": 7.46406e-05,
+      "usage_quantity": 0.0037320303,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-BoxUsage:c4.4xlarge",
+      "blended_cost": 19.005,
+      "unblended_cost": 19.005,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-BoxUsage:t3.medium",
+      "blended_cost": 0.9551933232,
+      "unblended_cost": 0.9551933232,
+      "usage_quantity": 20.947222,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001230389,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.6002e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2.7175445432,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EU-DataTransfer-Out-Bytes",
+      "blended_cost": 0.0033607443,
+      "unblended_cost": 0.0033607443,
+      "usage_quantity": 0.0373416044,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUC1-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0007789313,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUC1-DataTransfer-Out-Bytes",
+      "blended_cost": 3.019e-07,
+      "unblended_cost": 3.019e-07,
+      "usage_quantity": 3.3529e-06,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUW2-BoxUsage:c6a.large",
+      "blended_cost": 1.9089,
+      "unblended_cost": 1.9089,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0032332956,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUW2-DataTransfer-Out-Bytes",
+      "blended_cost": 1.04476e-05,
+      "unblended_cost": 1.04476e-05,
+      "usage_quantity": 0.0001160815,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE1-CloudFront-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.3477334508,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE1-CloudFront-Out-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2331725487,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE2-BoxUsage:t2.medium",
+      "blended_cost": 0.9744,
+      "unblended_cost": 0.9744,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0067629923,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE2-DataTransfer-Out-Bytes",
+      "blended_cost": 7.85881e-05,
+      "unblended_cost": 7.85881e-05,
+      "usage_quantity": 0.0008731963,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-BoxUsage:t2.micro",
+      "blended_cost": 0.2436,
+      "unblended_cost": 0.2436,
+      "usage_quantity": 21.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0087203929,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 4.36122e-05,
+      "unblended_cost": 4.36122e-05,
+      "usage_quantity": 0.0004845725,
+      "usage_unit": "GB"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 298.7212435278001,
+    "total_usage": 1707.0676024528998,
+    "avg_period_cost": 1.6323565220098366,
+    "peak_usage": 63.2147116617,
+    "cost_trend": "decreasing"
+  }
+}

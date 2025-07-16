@@ -1,0 +1,101 @@
+{
+  "service_name": "Amazon EC2 Container Registry (ECR)",
+  "data_type": "service_usage",
+  "analysis_period": "10_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 10,
+    "start_date": "2025-07-06",
+    "end_date": "2025-07-16",
+    "description": "10 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.243760632,
+      "unblended_cost": 0.243760632,
+      "usage_quantity": 2.4376063176,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 1.0927509768,
+      "unblended_cost": 1.0927509768,
+      "usage_quantity": 10.92750972,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.243760632,
+      "unblended_cost": 0.243760632,
+      "usage_quantity": 2.4376063176,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 1.0927509768,
+      "unblended_cost": 1.0927509768,
+      "usage_quantity": 10.92750972,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.243760632,
+      "unblended_cost": 0.243760632,
+      "usage_quantity": 2.4376063176,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 1.0927509768,
+      "unblended_cost": 1.0927509768,
+      "usage_quantity": 10.92750972,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.243760632,
+      "unblended_cost": 0.243760632,
+      "usage_quantity": 2.4376063176,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 1.0927509768,
+      "unblended_cost": 1.0927509768,
+      "usage_quantity": 10.92750972,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "TimedStorage-ByteHrs",
+      "blended_cost": 0.243760632,
+      "unblended_cost": 0.243760632,
+      "usage_quantity": 2.4376063176,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 1.0927509768,
+      "unblended_cost": 1.0927509768,
+      "usage_quantity": 10.92750972,
+      "usage_unit": "GB-Month"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 6.682558044,
+    "total_usage": 66.825580188,
+    "avg_period_cost": 0.6682558044,
+    "peak_usage": 10.92750972,
+    "cost_trend": "increasing"
+  }
+}

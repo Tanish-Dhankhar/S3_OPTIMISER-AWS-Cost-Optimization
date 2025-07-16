@@ -1,0 +1,61 @@
+{
+  "service_name": "AWS Lambda",
+  "data_type": "service_region",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2181.69725,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2043.086,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2042.2145,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 2005.270125,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "ap-southeast-1",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1821.554375,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.0,
+    "total_usage": 10093.822250000001,
+    "avg_period_cost": 0.0,
+    "peak_usage": 2181.69725,
+    "cost_trend": "stable"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "service_name": "AmazonCloudWatch",
+  "data_type": "service_usage",
+  "analysis_period": "3_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-TimedStorage-ByteHrs",
+      "blended_cost": 6.79166e-05,
+      "unblended_cost": 7.41231e-05,
+      "usage_quantity": 0.0024707695,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-VendedLog-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0039326287,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "CW:MetricMonitorUsage",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2580645168,
+      "usage_unit": "Metrics"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0036745158,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-DataProcessing-Bytes",
+      "blended_cost": 0.083368348,
+      "unblended_cost": 0.083368348,
+      "usage_quantity": 0.1667366922,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0259478155,
+      "unblended_cost": 0.0276975087,
+      "usage_quantity": 0.9232502875,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-VendedLog-Bytes",
+      "blended_cost": 0.8201500213,
+      "unblended_cost": 0.8201500213,
+      "usage_quantity": 1.6403000411,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-DataProcessing-Bytes",
+      "blended_cost": 0.007548975,
+      "unblended_cost": 0.007548975,
+      "usage_quantity": 0.0150979487,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 0.0133334762,
+      "unblended_cost": 0.0133334771,
+      "usage_quantity": 0.4444492381,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-VendedLog-Bytes",
+      "blended_cost": 0.5480057653,
+      "unblended_cost": 0.5480057653,
+      "usage_quantity": 1.0960115294,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-TimedStorage-ByteHrs",
+      "blended_cost": 6.96202e-05,
+      "unblended_cost": 7.59823e-05,
+      "usage_quantity": 0.0025327444,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-VendedLog-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0038542206,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "CW:MetricMonitorUsage",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2580645168,
+      "usage_unit": "Metrics"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUC1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0036745158,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-DataProcessing-Bytes",
+      "blended_cost": 0.0834646541,
+      "unblended_cost": 0.0834646541,
+      "usage_quantity": 0.166929304,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0259879793,
+      "unblended_cost": 0.0277403806,
+      "usage_quantity": 0.9246793544,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-VendedLog-Bytes",
+      "blended_cost": 0.8218100617,
+      "unblended_cost": 0.8218100617,
+      "usage_quantity": 1.6436201224,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-DataProcessing-Bytes",
+      "blended_cost": 0.0075486633,
+      "unblended_cost": 0.0075486633,
+      "usage_quantity": 0.015097325,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 0.0133390487,
+      "unblended_cost": 0.0133390496,
+      "usage_quantity": 0.4446349868,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-VendedLog-Bytes",
+      "blended_cost": 0.5480562576,
+      "unblended_cost": 0.5480562576,
+      "usage_quantity": 1.0961125138,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-TimedStorage-ByteHrs",
+      "blended_cost": 7.12336e-05,
+      "unblended_cost": 7.77432e-05,
+      "usage_quantity": 0.0025914408,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-VendedLog-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0035005724,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "CW:MetricMonitorUsage",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.2043010758,
+      "usage_unit": "Metrics"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "EUC1-TimedStorage-ByteHrs",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0036745158,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE1-DataProcessing-Bytes",
+      "blended_cost": 0.0693990396,
+      "unblended_cost": 0.0693990396,
+      "usage_quantity": 0.1387980759,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE1-TimedStorage-ByteHrs",
+      "blended_cost": 0.026031853,
+      "unblended_cost": 0.0277872129,
+      "usage_quantity": 0.9262404277,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USE1-VendedLog-Bytes",
+      "blended_cost": 0.6837870483,
+      "unblended_cost": 0.6837870483,
+      "usage_quantity": 1.3675740956,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-DataProcessing-Bytes",
+      "blended_cost": 0.0062892172,
+      "unblended_cost": 0.0062892172,
+      "usage_quantity": 0.0125784326,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-TimedStorage-ByteHrs",
+      "blended_cost": 0.0133453962,
+      "unblended_cost": 0.0133453971,
+      "usage_quantity": 0.4448465721,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-VendedLog-Bytes",
+      "blended_cost": 0.4568410106,
+      "unblended_cost": 0.4568410106,
+      "usage_quantity": 0.9136820201,
+      "usage_unit": "GB"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 4.2544634013,
+    "total_usage": 13.1309750006,
+    "avg_period_cost": 0.14181544671,
+    "peak_usage": 1.6436201224,
+    "cost_trend": "increasing"
+  }
+}

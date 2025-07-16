@@ -1,0 +1,45 @@
+{
+  "service_name": "Amazon Elastic File System",
+  "data_type": "service_region",
+  "analysis_period": "3_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 0.22715856,
+      "unblended_cost": 0.22715856,
+      "usage_quantity": 0.7575209832,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 0.22715856,
+      "unblended_cost": 0.22715856,
+      "usage_quantity": 0.7575209832,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 0.19876374,
+      "unblended_cost": 0.19876374,
+      "usage_quantity": 0.6628308603,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.65308086,
+    "total_usage": 2.1778728267000003,
+    "avg_period_cost": 0.21769362,
+    "peak_usage": 0.7575209832,
+    "cost_trend": "increasing"
+  }
+}

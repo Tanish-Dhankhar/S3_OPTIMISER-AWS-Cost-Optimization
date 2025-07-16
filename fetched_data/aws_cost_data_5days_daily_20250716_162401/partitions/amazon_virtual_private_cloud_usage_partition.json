@@ -1,0 +1,405 @@
+{
+  "service_name": "Amazon Virtual Private Cloud",
+  "data_type": "service_usage",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "APS3-PublicIPv4:InUseAddress",
+      "blended_cost": 2.64,
+      "unblended_cost": 2.64,
+      "usage_quantity": 528.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EU-PublicIPv4:InUseAddress",
+      "blended_cost": 2.88,
+      "unblended_cost": 2.88,
+      "usage_quantity": 576.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUC1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.24,
+      "unblended_cost": 0.24,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUC1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "EUW2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.36,
+      "unblended_cost": 0.36,
+      "usage_quantity": 72.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.72,
+      "unblended_cost": 0.72,
+      "usage_quantity": 144.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USE2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USW2-PublicIPv4:IdleAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "USW2-PublicIPv4:InUseAddress",
+      "blended_cost": 3.48,
+      "unblended_cost": 3.48,
+      "usage_quantity": 696.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "APS3-PublicIPv4:InUseAddress",
+      "blended_cost": 2.64,
+      "unblended_cost": 2.64,
+      "usage_quantity": 528.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EU-PublicIPv4:InUseAddress",
+      "blended_cost": 2.88,
+      "unblended_cost": 2.88,
+      "usage_quantity": 576.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUC1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.24,
+      "unblended_cost": 0.24,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUC1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "EUW2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.36,
+      "unblended_cost": 0.36,
+      "usage_quantity": 72.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.72,
+      "unblended_cost": 0.72,
+      "usage_quantity": 144.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USE2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USW2-PublicIPv4:IdleAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "USW2-PublicIPv4:InUseAddress",
+      "blended_cost": 3.48,
+      "unblended_cost": 3.48,
+      "usage_quantity": 696.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS3-PublicIPv4:InUseAddress",
+      "blended_cost": 2.64,
+      "unblended_cost": 2.64,
+      "usage_quantity": 528.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EU-PublicIPv4:InUseAddress",
+      "blended_cost": 2.88,
+      "unblended_cost": 2.88,
+      "usage_quantity": 576.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.24,
+      "unblended_cost": 0.24,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUC1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "EUW2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.36,
+      "unblended_cost": 0.36,
+      "usage_quantity": 72.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.72,
+      "unblended_cost": 0.72,
+      "usage_quantity": 144.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USE2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-PublicIPv4:IdleAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-PublicIPv4:InUseAddress",
+      "blended_cost": 3.48,
+      "unblended_cost": 3.48,
+      "usage_quantity": 696.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS3-PublicIPv4:InUseAddress",
+      "blended_cost": 2.64,
+      "unblended_cost": 2.64,
+      "usage_quantity": 528.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EU-PublicIPv4:InUseAddress",
+      "blended_cost": 2.88,
+      "unblended_cost": 2.88,
+      "usage_quantity": 576.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUC1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.24,
+      "unblended_cost": 0.24,
+      "usage_quantity": 48.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUC1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "EUW2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.36,
+      "unblended_cost": 0.36,
+      "usage_quantity": 72.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-PublicIPv4:IdleAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE1-PublicIPv4:InUseAddress",
+      "blended_cost": 0.72,
+      "unblended_cost": 0.72,
+      "usage_quantity": 144.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USE2-PublicIPv4:InUseAddress",
+      "blended_cost": 0.12,
+      "unblended_cost": 0.12,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-PublicIPv4:IdleAddress",
+      "blended_cost": 0.6,
+      "unblended_cost": 0.6,
+      "usage_quantity": 120.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-PublicIPv4:InUseAddress",
+      "blended_cost": 3.48,
+      "unblended_cost": 3.48,
+      "usage_quantity": 696.0,
+      "usage_unit": "Hrs"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 47.99999999999999,
+    "total_usage": 9600.0,
+    "avg_period_cost": 0.9999999999999999,
+    "peak_usage": 696.0,
+    "cost_trend": "stable"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "service_name": "Amazon Route 53",
+  "data_type": "service_region",
+  "analysis_period": "10_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 10,
+    "start_date": "2025-07-06",
+    "end_date": "2025-07-16",
+    "description": "10 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0005332,
+      "unblended_cost": 0.0005332,
+      "usage_quantity": 7220.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "global",
+      "blended_cost": 0.000764,
+      "unblended_cost": 0.000764,
+      "usage_quantity": 8242.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "global",
+      "blended_cost": 0.000776,
+      "unblended_cost": 0.000776,
+      "usage_quantity": 8293.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0007336,
+      "unblended_cost": 0.0007336,
+      "usage_quantity": 8162.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0007892,
+      "unblended_cost": 0.0007892,
+      "usage_quantity": 8870.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0007848,
+      "unblended_cost": 0.0007848,
+      "usage_quantity": 8682.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0014316,
+      "unblended_cost": 0.0014316,
+      "usage_quantity": 9530.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "global",
+      "blended_cost": 0.001884,
+      "unblended_cost": 0.001884,
+      "usage_quantity": 10885.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0016112,
+      "unblended_cost": 0.0016112,
+      "usage_quantity": 10808.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0008492,
+      "unblended_cost": 0.0008492,
+      "usage_quantity": 7491.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.010156799999999999,
+    "total_usage": 88183.0,
+    "avg_period_cost": 0.00101568,
+    "peak_usage": 10885.0,
+    "cost_trend": "increasing"
+  }
+}

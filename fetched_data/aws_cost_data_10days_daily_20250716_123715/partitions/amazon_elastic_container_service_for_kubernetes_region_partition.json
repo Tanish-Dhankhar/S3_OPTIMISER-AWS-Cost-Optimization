@@ -1,0 +1,181 @@
+{
+  "service_name": "Amazon Elastic Container Service for Kubernetes",
+  "data_type": "service_region",
+  "analysis_period": "10_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 10,
+    "start_date": "2025-07-06",
+    "end_date": "2025-07-16",
+    "description": "10 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.4,
+      "unblended_cost": 2.4,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "us-east-1",
+      "blended_cost": 2.1,
+      "unblended_cost": 2.1,
+      "usage_quantity": 21.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "us-west-2",
+      "blended_cost": 2.1,
+      "unblended_cost": 2.1,
+      "usage_quantity": 21.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 47.39999999999999,
+    "total_usage": 474.0,
+    "avg_period_cost": 2.3699999999999997,
+    "peak_usage": 24.0,
+    "cost_trend": "stable"
+  }
+}

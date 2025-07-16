@@ -1,0 +1,2652 @@
+{
+  "data_type": "service_region",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "group_definitions": [
+    {
+      "Type": "DIMENSION",
+      "Key": "SERVICE"
+    },
+    {
+      "Type": "DIMENSION",
+      "Key": "REGION"
+    }
+  ],
+  "results_by_time": [
+    {
+      "start_date": "2025-07-11",
+      "end_date": "2025-07-12",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Amplify",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 6.11274e-05,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Backup",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 3.54e-07,
+          "unblended_cost": 3.54e-07,
+          "usage_quantity": 7.0806e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.129032256,
+          "unblended_cost": 0.129032256,
+          "usage_quantity": 0.129032256,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 16.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.064516128,
+          "unblended_cost": 0.064516128,
+          "usage_quantity": 384.064516128,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 192.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 2181.69725,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-north-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.3474525792,
+          "unblended_cost": 0.3474525792,
+          "usage_quantity": 51426.225806448,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.1032258048,
+          "unblended_cost": 0.1032258048,
+          "usage_quantity": 0.258064512,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "global",
+          "blended_cost": 0.2580645144,
+          "unblended_cost": 0.2580645144,
+          "usage_quantity": 0.1290322584,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 1.415e-07,
+          "unblended_cost": 1.415e-07,
+          "usage_quantity": 1.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.243760632,
+          "unblended_cost": 0.243760632,
+          "usage_quantity": 2.4376063176,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 1.0927509768,
+          "unblended_cost": 1.0927509768,
+          "usage_quantity": 10.92750972,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.816,
+          "unblended_cost": 0.816,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.5151180177,
+          "unblended_cost": 0.5151187802,
+          "usage_quantity": 54.1609735659,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.2209581277,
+          "unblended_cost": 0.2209581303,
+          "usage_quantity": 26.4009624658,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 1.3762131789,
+          "unblended_cost": 1.3762131789,
+          "usage_quantity": 25.0968569686,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.3487389747,
+          "unblended_cost": 0.3487389747,
+          "usage_quantity": 52.6056536477,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.1497273131,
+          "unblended_cost": 0.1497273131,
+          "usage_quantity": 25.6179024187,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 10.0057117689,
+          "unblended_cost": 10.005711875,
+          "usage_quantity": 471.9026038088,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.1484179659,
+          "unblended_cost": 0.1484179706,
+          "usage_quantity": 1.6805141492,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 5.9903716577,
+          "unblended_cost": 5.9903736343,
+          "usage_quantity": 115.7150167787,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 20.2911673157,
+          "unblended_cost": 20.2912383289,
+          "usage_quantity": 67.4064714141,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 5.0688,
+          "unblended_cost": 5.0688,
+          "usage_quantity": 24.0090211598,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 4.766e-07,
+          "unblended_cost": 4.766e-07,
+          "usage_quantity": 0.0008409254,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 22.8159929835,
+          "unblended_cost": 22.8159929835,
+          "usage_quantity": 49.1002621013,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 2.1816120681,
+          "unblended_cost": 2.1816120681,
+          "usage_quantity": 24.0063063811,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 9.5421340526,
+          "unblended_cost": 9.5421340526,
+          "usage_quantity": 153.229320876,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 1.1137083893,
+          "unblended_cost": 1.1137083893,
+          "usage_quantity": 24.0087996037,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.2785095738,
+          "unblended_cost": 0.2785095738,
+          "usage_quantity": 24.007262378,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.22715856,
+          "unblended_cost": 0.22715856,
+          "usage_quantity": 0.7575209832,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 5.750254114,
+          "unblended_cost": 5.7503028085,
+          "usage_quantity": 240.5166071932,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 1.2105050166,
+          "unblended_cost": 1.2105050293,
+          "usage_quantity": 48.110296413,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 6.6684097215,
+          "unblended_cost": 6.6684097215,
+          "usage_quantity": 264.50221648,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.6380202823,
+          "unblended_cost": 0.6380202823,
+          "usage_quantity": 24.2460601485,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.5428937401,
+          "unblended_cost": 0.5428937402,
+          "usage_quantity": 24.3208133571,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.3305573455,
+          "unblended_cost": 4.3305575592,
+          "usage_quantity": 192.4451889251,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 1.4945934839,
+          "unblended_cost": 1.4945934839,
+          "usage_quantity": 73.9357544602,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 7.3309895419,
+          "unblended_cost": 7.3309895419,
+          "usage_quantity": 25.6133829764,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0007848,
+          "unblended_cost": 0.0007848,
+          "usage_quantity": 8682.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-northeast-1",
+          "blended_cost": 1.2e-08,
+          "unblended_cost": 1.2e-08,
+          "usage_quantity": 4.793e-07,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.0014994235,
+          "unblended_cost": 0.0015005842,
+          "usage_quantity": 73.0449455255,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0043948284,
+          "unblended_cost": 0.0043948284,
+          "usage_quantity": 2824.0007051351,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0001167236,
+          "unblended_cost": 0.0001167236,
+          "usage_quantity": 0.0047642237,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 6.6641e-06,
+          "unblended_cost": 6.6641e-06,
+          "usage_quantity": 5.0000007171,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.025537634,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.0025952697,
+          "unblended_cost": 0.0025952697,
+          "usage_quantity": 17.1114988274,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.0053898151,
+          "unblended_cost": 0.0053898151,
+          "usage_quantity": 0.2343397901,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 2.64,
+          "unblended_cost": 2.64,
+          "usage_quantity": 528.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.6,
+          "unblended_cost": 0.6,
+          "usage_quantity": 120.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 3.0,
+          "unblended_cost": 3.0,
+          "usage_quantity": 600.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.84,
+          "unblended_cost": 0.84,
+          "usage_quantity": 168.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.08,
+          "unblended_cost": 4.08,
+          "usage_quantity": 816.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 6.45304e-05,
+          "unblended_cost": 7.04274e-05,
+          "usage_quantity": 0.0065411185,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.0036745158,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 1.0106227893,
+          "unblended_cost": 1.0123661241,
+          "usage_quantity": 3.147498269,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.5689510841,
+          "unblended_cost": 0.5689510851,
+          "usage_quantity": 1.5552954224,
+          "usage_unit": "N/A"
+        }
+      ]
+    },
+    {
+      "start_date": "2025-07-12",
+      "end_date": "2025-07-13",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Amplify",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 4.4331e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Backup",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 3.54e-07,
+          "unblended_cost": 3.54e-07,
+          "usage_quantity": 7.0806e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.129032256,
+          "unblended_cost": 0.129032256,
+          "usage_quantity": 0.129032256,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 1.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.064516128,
+          "unblended_cost": 0.064516128,
+          "usage_quantity": 384.064516128,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 193.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 2043.086,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-north-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.3495225792,
+          "unblended_cost": 0.3495225792,
+          "usage_quantity": 51840.225806448,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.1032258048,
+          "unblended_cost": 0.1032258048,
+          "usage_quantity": 0.258064512,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "global",
+          "blended_cost": 0.2580645144,
+          "unblended_cost": 0.2580645144,
+          "usage_quantity": 0.1290322584,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.243760632,
+          "unblended_cost": 0.243760632,
+          "usage_quantity": 2.4376063176,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 1.0927509768,
+          "unblended_cost": 1.0927509768,
+          "usage_quantity": 10.92750972,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.816,
+          "unblended_cost": 0.816,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.5149045762,
+          "unblended_cost": 0.5149048121,
+          "usage_quantity": 54.1414623797,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.2203066388,
+          "unblended_cost": 0.2203066436,
+          "usage_quantity": 26.3968234825,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 1.3762132273,
+          "unblended_cost": 1.3762132273,
+          "usage_quantity": 25.0969189211,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.4459567188,
+          "unblended_cost": 0.4459567188,
+          "usage_quantity": 54.5409784838,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.149708274,
+          "unblended_cost": 0.149708274,
+          "usage_quantity": 25.6159908932,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 5.757306705,
+          "unblended_cost": 5.7573067592,
+          "usage_quantity": 275.4494510791,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.1484180136,
+          "unblended_cost": 0.1484180183,
+          "usage_quantity": 1.6805145607,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 5.9903534065,
+          "unblended_cost": 5.9903546295,
+          "usage_quantity": 115.7132243853,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 20.2755443123,
+          "unblended_cost": 20.2755458433,
+          "usage_quantity": 48.0048360697,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 5.0688,
+          "unblended_cost": 5.0688,
+          "usage_quantity": 24.0067252854,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 5.601e-07,
+          "unblended_cost": 5.601e-07,
+          "usage_quantity": 0.0011702973,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 22.8164602163,
+          "unblended_cost": 22.8164602163,
+          "usage_quantity": 56.3132382208,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 2.1816091077,
+          "unblended_cost": 2.1816091077,
+          "usage_quantity": 24.00231076,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 9.5580084101,
+          "unblended_cost": 9.5580084101,
+          "usage_quantity": 160.8207380045,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 1.1137801437,
+          "unblended_cost": 1.1137801437,
+          "usage_quantity": 24.0056680468,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.2784307458,
+          "unblended_cost": 0.2784307458,
+          "usage_quantity": 24.0056659566,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.22715856,
+          "unblended_cost": 0.22715856,
+          "usage_quantity": 0.7575209832,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 5.7478564705,
+          "unblended_cost": 5.7478939338,
+          "usage_quantity": 240.3612116512,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 1.2104066577,
+          "unblended_cost": 1.21040667,
+          "usage_quantity": 48.0991519599,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 6.6606695324,
+          "unblended_cost": 6.6606695324,
+          "usage_quantity": 264.327990607,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.6379993827,
+          "unblended_cost": 0.6379993827,
+          "usage_quantity": 24.2472852061,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.5433822812,
+          "unblended_cost": 0.5433822812,
+          "usage_quantity": 24.3536142335,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.3280381279,
+          "unblended_cost": 4.3280383199,
+          "usage_quantity": 192.3249234006,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 1.4945931656,
+          "unblended_cost": 1.4945931656,
+          "usage_quantity": 73.9357466033,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 7.3309758209,
+          "unblended_cost": 7.3309758209,
+          "usage_quantity": 25.6130816822,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0014316,
+          "unblended_cost": 0.0014316,
+          "usage_quantity": 9530.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-northeast-1",
+          "blended_cost": 1.2e-08,
+          "unblended_cost": 1.2e-08,
+          "usage_quantity": 4.793e-07,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.0010379413,
+          "unblended_cost": 0.0010379413,
+          "usage_quantity": 0.0415176513,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.004116208,
+          "unblended_cost": 0.004116208,
+          "usage_quantity": 2644.0007203201,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0001167236,
+          "unblended_cost": 0.0001167236,
+          "usage_quantity": 0.0047642237,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 2e-10,
+          "unblended_cost": 2e-10,
+          "usage_quantity": 7.4e-09,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.025537634,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.0025641309,
+          "unblended_cost": 0.0025641309,
+          "usage_quantity": 0.1114839524,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.0054012435,
+          "unblended_cost": 0.0054012435,
+          "usage_quantity": 3.2344023284,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 2.64,
+          "unblended_cost": 2.64,
+          "usage_quantity": 528.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.6,
+          "unblended_cost": 0.6,
+          "usage_quantity": 120.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 3.0,
+          "unblended_cost": 3.0,
+          "usage_quantity": 600.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.84,
+          "unblended_cost": 0.84,
+          "usage_quantity": 168.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.08,
+          "unblended_cost": 4.08,
+          "usage_quantity": 816.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 6.62647e-05,
+          "unblended_cost": 7.23202e-05,
+          "usage_quantity": 0.0063460613,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.0036745158,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.9300072932,
+          "unblended_cost": 0.9317543739,
+          "usage_quantity": 2.9881327754,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.5689100177,
+          "unblended_cost": 0.5689100186,
+          "usage_quantity": 1.5554053137,
+          "usage_unit": "N/A"
+        }
+      ]
+    },
+    {
+      "start_date": "2025-07-13",
+      "end_date": "2025-07-14",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Amplify",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 1.5964e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Backup",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 3.54e-07,
+          "unblended_cost": 3.54e-07,
+          "usage_quantity": 7.0806e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.129032256,
+          "unblended_cost": 0.129032256,
+          "usage_quantity": 0.129032256,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.064516128,
+          "unblended_cost": 0.064516128,
+          "usage_quantity": 383.064516128,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 191.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 2042.2145,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-north-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.3495225792,
+          "unblended_cost": 0.3495225792,
+          "usage_quantity": 51840.225806448,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.1032258048,
+          "unblended_cost": 0.1032258048,
+          "usage_quantity": 0.258064512,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "global",
+          "blended_cost": 0.2580645144,
+          "unblended_cost": 0.2580645144,
+          "usage_quantity": 0.1290322584,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.243760632,
+          "unblended_cost": 0.243760632,
+          "usage_quantity": 2.4376063176,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 1.0927509768,
+          "unblended_cost": 1.0927509768,
+          "usage_quantity": 10.92750972,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.816,
+          "unblended_cost": 0.816,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.5149042976,
+          "unblended_cost": 0.5149045334,
+          "usage_quantity": 54.1412282741,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.2203069453,
+          "unblended_cost": 0.2203069498,
+          "usage_quantity": 26.3963265592,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 1.3762132268,
+          "unblended_cost": 1.3762132268,
+          "usage_quantity": 25.0967956068,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.4459423877,
+          "unblended_cost": 0.4459423877,
+          "usage_quantity": 54.5392570541,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.1497082452,
+          "unblended_cost": 0.1497082452,
+          "usage_quantity": 25.6159948755,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 5.0613811774,
+          "unblended_cost": 5.061381223,
+          "usage_quantity": 243.9174668407,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.1484179156,
+          "unblended_cost": 0.1484179202,
+          "usage_quantity": 1.6805086199,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 5.9903533837,
+          "unblended_cost": 5.9903546022,
+          "usage_quantity": 115.7129871152,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 20.2755273227,
+          "unblended_cost": 20.275528779,
+          "usage_quantity": 48.0045449805,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 5.0688,
+          "unblended_cost": 5.0688,
+          "usage_quantity": 24.0044847729,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 5.604e-07,
+          "unblended_cost": 5.604e-07,
+          "usage_quantity": 0.0009174004,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 22.8148498526,
+          "unblended_cost": 22.8148498526,
+          "usage_quantity": 48.0079391861,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 2.1816122576,
+          "unblended_cost": 2.1816122576,
+          "usage_quantity": 24.0008482769,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 9.553681856,
+          "unblended_cost": 9.553681856,
+          "usage_quantity": 149.9562741835,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 1.1136412161,
+          "unblended_cost": 1.1136412161,
+          "usage_quantity": 24.0011123635,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.2785201752,
+          "unblended_cost": 0.2785201752,
+          "usage_quantity": 24.0060711085,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.22715856,
+          "unblended_cost": 0.22715856,
+          "usage_quantity": 0.7575209832,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 5.7519188123,
+          "unblended_cost": 5.7519770084,
+          "usage_quantity": 240.4435271511,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 1.210507164,
+          "unblended_cost": 1.2105071773,
+          "usage_quantity": 48.1126440088,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 6.6623735245,
+          "unblended_cost": 6.6623735245,
+          "usage_quantity": 264.4851761662,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.6383206262,
+          "unblended_cost": 0.6383206262,
+          "usage_quantity": 24.264672383,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.5432476306,
+          "unblended_cost": 0.5432476308,
+          "usage_quantity": 24.3426616512,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.3262441799,
+          "unblended_cost": 4.3262443771,
+          "usage_quantity": 192.273288031,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 1.494591688,
+          "unblended_cost": 1.494591688,
+          "usage_quantity": 73.9357137612,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 7.3309755471,
+          "unblended_cost": 7.3309755471,
+          "usage_quantity": 25.6130750798,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "global",
+          "blended_cost": 0.001884,
+          "unblended_cost": 0.001884,
+          "usage_quantity": 10885.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-northeast-1",
+          "blended_cost": 1.2e-08,
+          "unblended_cost": 1.2e-08,
+          "usage_quantity": 4.793e-07,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.0014058548,
+          "unblended_cost": 0.0014058548,
+          "usage_quantity": 2.0499481975,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.004104114,
+          "unblended_cost": 0.004104114,
+          "usage_quantity": 2636.0007325612,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0001167236,
+          "unblended_cost": 0.0001167236,
+          "usage_quantity": 0.0047642237,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 2e-10,
+          "unblended_cost": 2e-10,
+          "usage_quantity": 7.4e-09,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.025537634,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.0031120915,
+          "unblended_cost": 0.0031120915,
+          "usage_quantity": 8.1175368478,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.005400404,
+          "unblended_cost": 0.005400404,
+          "usage_quantity": 1.2344018888,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 2.64,
+          "unblended_cost": 2.64,
+          "usage_quantity": 528.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.6,
+          "unblended_cost": 0.6,
+          "usage_quantity": 120.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 3.0,
+          "unblended_cost": 3.0,
+          "usage_quantity": 600.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.84,
+          "unblended_cost": 0.84,
+          "usage_quantity": 168.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.08,
+          "unblended_cost": 4.08,
+          "usage_quantity": 816.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 6.79166e-05,
+          "unblended_cost": 7.41231e-05,
+          "usage_quantity": 0.0064033982,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.0036745158,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.9294661848,
+          "unblended_cost": 0.931215878,
+          "usage_quantity": 2.9883515376,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.5688882165,
+          "unblended_cost": 0.5688882174,
+          "usage_quantity": 1.5555587162,
+          "usage_unit": "N/A"
+        }
+      ]
+    },
+    {
+      "start_date": "2025-07-14",
+      "end_date": "2025-07-15",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Backup",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 3.54e-07,
+          "unblended_cost": 3.54e-07,
+          "usage_quantity": 7.0806e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Cost Explorer",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.22,
+          "unblended_cost": 0.22,
+          "usage_quantity": 22.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.129032256,
+          "unblended_cost": 0.129032256,
+          "usage_quantity": 0.129032256,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.064516128,
+          "unblended_cost": 0.064516128,
+          "usage_quantity": 383.064516128,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 194.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 2005.270125,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-north-1",
+          "blended_cost": 0.0129032256,
+          "unblended_cost": 0.0129032256,
+          "usage_quantity": 0.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.3495225792,
+          "unblended_cost": 0.3495225792,
+          "usage_quantity": 51840.225806448,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.1032258048,
+          "unblended_cost": 0.1032258048,
+          "usage_quantity": 0.258064512,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "global",
+          "blended_cost": 0.2580645144,
+          "unblended_cost": 0.2580645144,
+          "usage_quantity": 0.1290322584,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.243760632,
+          "unblended_cost": 0.243760632,
+          "usage_quantity": 2.4376063176,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 1.0927509768,
+          "unblended_cost": 1.0927509768,
+          "usage_quantity": 10.92750972,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.816,
+          "unblended_cost": 0.816,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.5148787372,
+          "unblended_cost": 0.5148788834,
+          "usage_quantity": 54.1382995244,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.2203070363,
+          "unblended_cost": 0.22030704,
+          "usage_quantity": 26.3955255619,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 1.3762131244,
+          "unblended_cost": 1.3762131244,
+          "usage_quantity": 25.0969203229,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.4458825757,
+          "unblended_cost": 0.4458825757,
+          "usage_quantity": 54.5333087348,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.1497082877,
+          "unblended_cost": 0.1497082877,
+          "usage_quantity": 25.6159933547,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 4.7225830123,
+          "unblended_cost": 4.7225830542,
+          "usage_quantity": 228.2044971138,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.1484180981,
+          "unblended_cost": 0.1484181028,
+          "usage_quantity": 1.6805228039,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 5.9903530944,
+          "unblended_cost": 5.990354316,
+          "usage_quantity": 115.7132945987,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 20.2809797263,
+          "unblended_cost": 20.281005432,
+          "usage_quantity": 48.7835513689,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 5.0688,
+          "unblended_cost": 5.0688,
+          "usage_quantity": 24.0304962266,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 3.825e-07,
+          "unblended_cost": 3.825e-07,
+          "usage_quantity": 0.0007920827,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 22.8179598437,
+          "unblended_cost": 22.8179598437,
+          "usage_quantity": 49.0529168781,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 2.1816134863,
+          "unblended_cost": 2.1816134863,
+          "usage_quantity": 24.0152733043,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 9.5601846835,
+          "unblended_cost": 9.5601846835,
+          "usage_quantity": 144.7591848333,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 1.1138159648,
+          "unblended_cost": 1.1138159648,
+          "usage_quantity": 24.0065402946,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.2784279939,
+          "unblended_cost": 0.2784279939,
+          "usage_quantity": 24.0058618144,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.22715856,
+          "unblended_cost": 0.22715856,
+          "usage_quantity": 0.7575209832,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 5.7594964355,
+          "unblended_cost": 5.7595774105,
+          "usage_quantity": 240.6323949415,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 1.2105118594,
+          "unblended_cost": 1.2105118724,
+          "usage_quantity": 48.1159424309,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 6.6657556928,
+          "unblended_cost": 6.6657556928,
+          "usage_quantity": 264.4100577908,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.6381341125,
+          "unblended_cost": 0.6381341125,
+          "usage_quantity": 24.2505958885,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.5431803943,
+          "unblended_cost": 0.5431803943,
+          "usage_quantity": 24.343013978,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.3275112743,
+          "unblended_cost": 4.3275114104,
+          "usage_quantity": 192.3165135971,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 1.4945947201,
+          "unblended_cost": 1.4945947201,
+          "usage_quantity": 73.9357799917,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 7.3309753941,
+          "unblended_cost": 7.3309753941,
+          "usage_quantity": 25.6130723898,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0016112,
+          "unblended_cost": 0.0016112,
+          "usage_quantity": 10808.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-northeast-1",
+          "blended_cost": 1.2e-08,
+          "unblended_cost": 1.2e-08,
+          "usage_quantity": 4.793e-07,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.0010626471,
+          "unblended_cost": 0.0010626851,
+          "usage_quantity": 9.0418003477,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.004036253,
+          "unblended_cost": 0.004036253,
+          "usage_quantity": 2592.0007461218,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0001167236,
+          "unblended_cost": 0.0001167236,
+          "usage_quantity": 0.0047642237,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 2e-10,
+          "unblended_cost": 2e-10,
+          "usage_quantity": 7.4e-09,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.025537634,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.0025745171,
+          "unblended_cost": 0.0025745171,
+          "usage_quantity": 2.111488244,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.005400804,
+          "unblended_cost": 0.005400804,
+          "usage_quantity": 2.2344018888,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 2.64,
+          "unblended_cost": 2.64,
+          "usage_quantity": 528.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.6,
+          "unblended_cost": 0.6,
+          "usage_quantity": 120.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 3.0,
+          "unblended_cost": 3.0,
+          "usage_quantity": 600.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.36,
+          "unblended_cost": 0.36,
+          "usage_quantity": 72.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.84,
+          "unblended_cost": 0.84,
+          "usage_quantity": 168.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.08,
+          "unblended_cost": 4.08,
+          "usage_quantity": 816.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 6.96202e-05,
+          "unblended_cost": 7.59823e-05,
+          "usage_quantity": 0.006386965,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.0036745158,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.9312626951,
+          "unblended_cost": 0.9330150964,
+          "usage_quantity": 2.9932932976,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.5689439696,
+          "unblended_cost": 0.5689439705,
+          "usage_quantity": 1.5558448256,
+          "usage_unit": "N/A"
+        }
+      ]
+    },
+    {
+      "start_date": "2025-07-15",
+      "end_date": "2025-07-16",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Cost Explorer",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 12.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.112903224,
+          "unblended_cost": 0.112903224,
+          "usage_quantity": 0.112903224,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.05376344,
+          "unblended_cost": 0.05376344,
+          "usage_quantity": 322.05376344,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.028225806,
+          "unblended_cost": 0.028225806,
+          "usage_quantity": 0.028225806,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.02688172,
+          "unblended_cost": 0.02688172,
+          "usage_quantity": 160.02688172,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 1821.554375,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0112903224,
+          "unblended_cost": 0.0112903224,
+          "usage_quantity": 0.028225806,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "eu-north-1",
+          "blended_cost": 0.0112903224,
+          "unblended_cost": 0.0112903224,
+          "usage_quantity": 0.028225806,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.2950672568,
+          "unblended_cost": 0.2950672568,
+          "usage_quantity": 43207.197580642,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.0903225792,
+          "unblended_cost": 0.0903225792,
+          "usage_quantity": 0.225806448,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "global",
+          "blended_cost": 0.2258064501,
+          "unblended_cost": 0.2258064501,
+          "usage_quantity": 0.1129032261,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 40.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.213290553,
+          "unblended_cost": 0.213290553,
+          "usage_quantity": 2.1329055279,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.9561571047,
+          "unblended_cost": 0.9561571047,
+          "usage_quantity": 9.561571005,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.714,
+          "unblended_cost": 0.714,
+          "usage_quantity": 42.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.3257667907,
+          "unblended_cost": 0.3257670944,
+          "usage_quantity": 45.4012572411,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.1656940335,
+          "unblended_cost": 0.1656940449,
+          "usage_quantity": 22.822197741,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 1.1881598516,
+          "unblended_cost": 1.1881598516,
+          "usage_quantity": 21.8226612639,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 0.1760739499,
+          "unblended_cost": 0.1760739499,
+          "usage_quantity": 43.840287708,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.1122917095,
+          "unblended_cost": 0.1122917095,
+          "usage_quantity": 22.2130370691,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 4.1060446214,
+          "unblended_cost": 4.1060446587,
+          "usage_quantity": 200.7923124622,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.1114150878,
+          "unblended_cost": 0.1114151066,
+          "usage_quantity": 1.2705392401,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 4.9632659297,
+          "unblended_cost": 4.9632708734,
+          "usage_quantity": 97.9737417684,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 17.7448600268,
+          "unblended_cost": 17.744878084,
+          "usage_quantity": 44.5067748159,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 4.3982987136,
+          "unblended_cost": 4.3982987136,
+          "usage_quantity": 20.8326420272,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 3.019e-07,
+          "unblended_cost": 3.019e-07,
+          "usage_quantity": 0.0007822842,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 19.9636287081,
+          "unblended_cost": 19.9636287081,
+          "usage_quantity": 44.7059949208,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 1.9089104476,
+          "unblended_cost": 1.9089104476,
+          "usage_quantity": 21.0033493771,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 8.3144494523,
+          "unblended_cost": 8.3144494523,
+          "usage_quantity": 126.435771318,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.9744785881,
+          "unblended_cost": 0.9744785881,
+          "usage_quantity": 21.0076361886,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.2436436122,
+          "unblended_cost": 0.2436436122,
+          "usage_quantity": 21.0092049654,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 2.1,
+          "unblended_cost": 2.1,
+          "usage_quantity": 21.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 2.1,
+          "unblended_cost": 2.1,
+          "usage_quantity": 21.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.19876374,
+          "unblended_cost": 0.19876374,
+          "usage_quantity": 0.6628308603,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 5.048164232,
+          "unblended_cost": 5.0482555005,
+          "usage_quantity": 210.9073438123,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 1.0591524721,
+          "unblended_cost": 1.0591524829,
+          "usage_quantity": 42.0946818573,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 5.8314550555,
+          "unblended_cost": 5.8314550555,
+          "usage_quantity": 231.3616597833,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.5587146631,
+          "unblended_cost": 0.5587146631,
+          "usage_quantity": 21.2321964032,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.4751218547,
+          "unblended_cost": 0.4751218549,
+          "usage_quantity": 21.2875973753,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 3.7968183536,
+          "unblended_cost": 3.7968185694,
+          "usage_quantity": 168.67127923,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 1.2454951691,
+          "unblended_cost": 1.2454951691,
+          "usage_quantity": 61.6131481195,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 6.1091494115,
+          "unblended_cost": 6.1091494115,
+          "usage_quantity": 21.3442926297,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "global",
+          "blended_cost": 0.0008492,
+          "unblended_cost": 0.0008492,
+          "usage_quantity": 7491.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-northeast-1",
+          "blended_cost": 1.2e-08,
+          "unblended_cost": 1.2e-08,
+          "usage_quantity": 4.793e-07,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 0.0010484253,
+          "unblended_cost": 0.0010484291,
+          "usage_quantity": 4.0452560762,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.0036708087,
+          "unblended_cost": 0.0036708087,
+          "usage_quantity": 2356.0007603491,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0001167236,
+          "unblended_cost": 0.0001167236,
+          "usage_quantity": 0.0047642237,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 2e-10,
+          "unblended_cost": 2e-10,
+          "usage_quantity": 7.4e-09,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.0026730225,
+          "unblended_cost": 0.0026730225,
+          "usage_quantity": 1.1126894144,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.005400804,
+          "unblended_cost": 0.005400804,
+          "usage_quantity": 2.2344018888,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-south-1",
+          "blended_cost": 2.31,
+          "unblended_cost": 2.31,
+          "usage_quantity": 462.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 0.525,
+          "unblended_cost": 0.525,
+          "usage_quantity": 105.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.315,
+          "unblended_cost": 0.315,
+          "usage_quantity": 63.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-1",
+          "blended_cost": 2.625,
+          "unblended_cost": 2.625,
+          "usage_quantity": 525.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "eu-west-2",
+          "blended_cost": 0.315,
+          "unblended_cost": 0.315,
+          "usage_quantity": 63.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.525,
+          "unblended_cost": 0.525,
+          "usage_quantity": 105.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-east-2",
+          "blended_cost": 0.105,
+          "unblended_cost": 0.105,
+          "usage_quantity": 21.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 3.405,
+          "unblended_cost": 3.405,
+          "usage_quantity": 681.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "ap-southeast-1",
+          "blended_cost": 7.12336e-05,
+          "unblended_cost": 7.77432e-05,
+          "usage_quantity": 0.0060920132,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "eu-central-1",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 0.0036745158,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-east-1",
+          "blended_cost": 0.7792179409,
+          "unblended_cost": 0.7809733008,
+          "usage_quantity": 2.636913675,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "us-west-2",
+          "blended_cost": 0.476475624,
+          "unblended_cost": 0.4764756249,
+          "usage_quantity": 1.3711070248,
+          "usage_unit": "N/A"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_cost": 612.3817418916998,
+    "total_usage": 345030.7660132984,
+    "services": [
+      "AmazonCloudWatch",
+      "AWS Key Management Service",
+      "Amazon Elastic Compute Cloud - Compute",
+      "AWS Lambda",
+      "Amazon Elastic File System",
+      "Amazon Simple Storage Service",
+      "Amazon DynamoDB",
+      "AWS Backup",
+      "AWS Amplify",
+      "Amazon EC2 Container Registry (ECR)",
+      "AWS Cost Explorer",
+      "Amazon Elastic Container Service for Kubernetes",
+      "AWS Secrets Manager",
+      "Amazon Route 53",
+      "Amazon ElastiCache",
+      "AWS WAF",
+      "EC2 - Other",
+      "Amazon Relational Database Service",
+      "Amazon Elastic Load Balancing",
+      "Amazon Virtual Private Cloud"
+    ],
+    "time_periods": 5
+  }
+}

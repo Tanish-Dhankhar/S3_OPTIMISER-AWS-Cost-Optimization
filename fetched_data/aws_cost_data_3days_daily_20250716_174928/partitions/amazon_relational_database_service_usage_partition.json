@@ -1,0 +1,213 @@
+{
+  "service_name": "Amazon Relational Database Service",
+  "data_type": "service_usage",
+  "analysis_period": "3_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001071606,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 1.10464e-05,
+      "unblended_cost": 1.10464e-05,
+      "usage_quantity": 0.0001227318,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "InstanceUsage:db.t3.micro",
+      "blended_cost": 1.272,
+      "unblended_cost": 1.272,
+      "usage_quantity": 72.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "RDS:GP3-Storage",
+      "blended_cost": 0.2225806416,
+      "unblended_cost": 0.2225806416,
+      "usage_quantity": 1.9354838688,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 8.51482e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 7.8039e-06,
+      "unblended_cost": 7.8039e-06,
+      "usage_quantity": 8.67052e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-Multi-AZUsage:db.t3.large",
+      "blended_cost": 6.96,
+      "unblended_cost": 6.96,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "USW2-RDS:Multi-AZ-GP3-Storage",
+      "blended_cost": 0.3709677432,
+      "unblended_cost": 0.3709677432,
+      "usage_quantity": 1.6129032264,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001397002,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 1.40785e-05,
+      "unblended_cost": 1.40785e-05,
+      "usage_quantity": 0.0001564227,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "InstanceUsage:db.t3.micro",
+      "blended_cost": 1.272,
+      "unblended_cost": 1.272,
+      "usage_quantity": 72.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "RDS:GP3-Storage",
+      "blended_cost": 0.2225806416,
+      "unblended_cost": 0.2225806416,
+      "usage_quantity": 1.9354838688,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 8.4157e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 7.6509e-06,
+      "unblended_cost": 7.6509e-06,
+      "usage_quantity": 8.50064e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-Multi-AZUsage:db.t3.large",
+      "blended_cost": 6.96,
+      "unblended_cost": 6.96,
+      "usage_quantity": 24.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "USW2-RDS:Multi-AZ-GP3-Storage",
+      "blended_cost": 0.3709677432,
+      "unblended_cost": 0.3709677432,
+      "usage_quantity": 1.6129032264,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 0.0001193334,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "DataTransfer-Out-Bytes",
+      "blended_cost": 1.13011e-05,
+      "unblended_cost": 1.13011e-05,
+      "usage_quantity": 0.0001255621,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "InstanceUsage:db.t3.micro",
+      "blended_cost": 1.06,
+      "unblended_cost": 1.06,
+      "usage_quantity": 60.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "RDS:GP3-Storage",
+      "blended_cost": 0.185483868,
+      "unblended_cost": 0.185483868,
+      "usage_quantity": 1.612903224,
+      "usage_unit": "GB-Month"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-DataTransfer-In-Bytes",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 9.96587e-05,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-DataTransfer-Out-Bytes",
+      "blended_cost": 9.6255e-06,
+      "unblended_cost": 9.6255e-06,
+      "usage_quantity": 0.000106949,
+      "usage_unit": "GB"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-Multi-AZUsage:db.t3.large",
+      "blended_cost": 5.8,
+      "unblended_cost": 5.8,
+      "usage_quantity": 20.0,
+      "usage_unit": "Hrs"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "USW2-RDS:Multi-AZ-GP3-Storage",
+      "blended_cost": 0.309139786,
+      "unblended_cost": 0.309139786,
+      "usage_quantity": 1.344086022,
+      "usage_unit": "GB-Month"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 25.005781929899996,
+    "total_usage": 282.05508197169996,
+    "avg_period_cost": 1.0419075804124998,
+    "peak_usage": 72.0,
+    "cost_trend": "increasing"
+  }
+}

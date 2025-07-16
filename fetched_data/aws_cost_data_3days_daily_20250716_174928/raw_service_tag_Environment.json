@@ -1,0 +1,854 @@
+{
+  "data_type": "service_tag_Environment",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "group_definitions": [
+    {
+      "Type": "DIMENSION",
+      "Key": "SERVICE"
+    },
+    {
+      "Type": "TAG",
+      "Key": "Environment"
+    }
+  ],
+  "results_by_time": [
+    {
+      "start_date": "2025-07-13",
+      "end_date": "2025-07-14",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Amplify",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 1.5964e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Backup",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 3.54e-07,
+          "unblended_cost": 3.54e-07,
+          "usage_quantity": 7.0806e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.096774192,
+          "unblended_cost": 0.096774192,
+          "usage_quantity": 383.096774192,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$dev",
+          "blended_cost": 0.129032256,
+          "unblended_cost": 0.129032256,
+          "usage_quantity": 0.129032256,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 191.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 2042.2145,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.452748384,
+          "unblended_cost": 0.452748384,
+          "usage_quantity": 51840.48387096,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0258064512,
+          "unblended_cost": 0.0258064512,
+          "usage_quantity": 0.064516128,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.2580645144,
+          "unblended_cost": 0.2580645144,
+          "usage_quantity": 0.1290322584,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 1.1840656152,
+          "unblended_cost": 1.1840656152,
+          "usage_quantity": 11.8406561184,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.1524459936,
+          "unblended_cost": 0.1524459936,
+          "usage_quantity": 1.5244599192,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.816,
+          "unblended_cost": 0.816,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 9.4323878035,
+          "unblended_cost": 9.4323893124,
+          "usage_quantity": 449.2293917044,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 4.4748397758,
+          "unblended_cost": 4.4748397759,
+          "usage_quantity": 97.8711732411,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 61.2866311138,
+          "unblended_cost": 61.2866325701,
+          "usage_quantity": 341.9791640284,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 2.1268e-06,
+          "unblended_cost": 2.1268e-06,
+          "usage_quantity": 0.0030282439,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 7.68e-06,
+          "unblended_cost": 7.68e-06,
+          "usage_quantity": 0.0003513816,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.22715088,
+          "unblended_cost": 0.22715088,
+          "usage_quantity": 0.7571696016,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 18.5926119375,
+          "unblended_cost": 18.5926703443,
+          "usage_quantity": 769.9219693913,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.54,
+          "unblended_cost": 0.54,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 1.494591688,
+          "unblended_cost": 1.494591688,
+          "usage_quantity": 73.9357137612,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 7.3309755471,
+          "unblended_cost": 7.3309755471,
+          "usage_quantity": 25.6130750798,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0016592,
+          "unblended_cost": 0.0016592,
+          "usage_quantity": 6488.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0002248,
+          "unblended_cost": 0.0002248,
+          "usage_quantity": 4397.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0096410818,
+          "unblended_cost": 0.0096410818,
+          "usage_quantity": 2647.2346633065,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0044981183,
+          "unblended_cost": 0.0044981183,
+          "usage_quantity": 0.1982585332,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 11.88,
+          "unblended_cost": 11.88,
+          "usage_quantity": 2376.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.9373429969,
+          "unblended_cost": 0.9390988966,
+          "usage_quantity": 3.0221914172,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.561079321,
+          "unblended_cost": 0.5610793219,
+          "usage_quantity": 1.5317967506,
+          "usage_unit": "N/A"
+        }
+      ]
+    },
+    {
+      "start_date": "2025-07-14",
+      "end_date": "2025-07-15",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Backup",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 3.54e-07,
+          "unblended_cost": 3.54e-07,
+          "usage_quantity": 7.0806e-06,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Cost Explorer",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.22,
+          "unblended_cost": 0.22,
+          "usage_quantity": 22.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.096774192,
+          "unblended_cost": 0.096774192,
+          "usage_quantity": 383.096774192,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$dev",
+          "blended_cost": 0.129032256,
+          "unblended_cost": 0.129032256,
+          "usage_quantity": 0.129032256,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.032258064,
+          "unblended_cost": 0.032258064,
+          "usage_quantity": 194.032258064,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 2005.270125,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.452748384,
+          "unblended_cost": 0.452748384,
+          "usage_quantity": 51840.48387096,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0258064512,
+          "unblended_cost": 0.0258064512,
+          "usage_quantity": 0.064516128,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.2580645144,
+          "unblended_cost": 0.2580645144,
+          "usage_quantity": 0.1290322584,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 1.1840656152,
+          "unblended_cost": 1.1840656152,
+          "usage_quantity": 11.8406561184,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.1524459936,
+          "unblended_cost": 0.1524459936,
+          "usage_quantity": 1.5244599192,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.816,
+          "unblended_cost": 0.816,
+          "usage_quantity": 48.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 9.0935044472,
+          "unblended_cost": 9.0935058621,
+          "usage_quantity": 433.5068766105,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 4.4748395189,
+          "unblended_cost": 4.4748395221,
+          "usage_quantity": 97.8714854046,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 61.301780627,
+          "unblended_cost": 61.3018063327,
+          "usage_quantity": 338.6516537096,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 1.454e-06,
+          "unblended_cost": 1.454e-06,
+          "usage_quantity": 0.0029630933,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 2.4,
+          "unblended_cost": 2.4,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 7.68e-06,
+          "unblended_cost": 7.68e-06,
+          "usage_quantity": 0.0003513816,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.22715088,
+          "unblended_cost": 0.22715088,
+          "usage_quantity": 0.7571696016,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 18.6045897688,
+          "unblended_cost": 18.6046708929,
+          "usage_quantity": 770.0685186268,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.54,
+          "unblended_cost": 0.54,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 1.4945947201,
+          "unblended_cost": 1.4945947201,
+          "usage_quantity": 73.9357799917,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 7.3309753941,
+          "unblended_cost": 7.3309753941,
+          "usage_quantity": 25.6130723898,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0013916,
+          "unblended_cost": 0.0013916,
+          "usage_quantity": 6398.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0002196,
+          "unblended_cost": 0.0002196,
+          "usage_quantity": 4410.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0086928387,
+          "unblended_cost": 0.0086928767,
+          "usage_quantity": 2605.2204804135,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0044981183,
+          "unblended_cost": 0.0044981183,
+          "usage_quantity": 0.1982585332,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 11.88,
+          "unblended_cost": 11.88,
+          "usage_quantity": 2376.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 24.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.939140897,
+          "unblended_cost": 0.9408996604,
+          "usage_quantity": 3.0271160511,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.5611353879,
+          "unblended_cost": 0.5611353888,
+          "usage_quantity": 1.5320835529,
+          "usage_unit": "N/A"
+        }
+      ]
+    },
+    {
+      "start_date": "2025-07-15",
+      "end_date": "2025-07-16",
+      "total_cost": 0.0,
+      "groups": [
+        {
+          "service": "AWS Cost Explorer",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.12,
+          "unblended_cost": 0.12,
+          "usage_quantity": 12.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.081989246,
+          "unblended_cost": 0.081989246,
+          "usage_quantity": 322.081989246,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$dev",
+          "blended_cost": 0.112903224,
+          "unblended_cost": 0.112903224,
+          "usage_quantity": 0.112903224,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Key Management Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.02688172,
+          "unblended_cost": 0.02688172,
+          "usage_quantity": 160.02688172,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Lambda",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 1821.554375,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.385389836,
+          "unblended_cost": 0.385389836,
+          "usage_quantity": 43207.42338709,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS Secrets Manager",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0225806448,
+          "unblended_cost": 0.0225806448,
+          "usage_quantity": 0.056451612,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AWS WAF",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.2258064501,
+          "unblended_cost": 0.2258064501,
+          "usage_quantity": 0.1129032261,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon DynamoDB",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0,
+          "unblended_cost": 0.0,
+          "usage_quantity": 40.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 1.0360574133,
+          "unblended_cost": 1.0360574133,
+          "usage_quantity": 10.3605741036,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon EC2 Container Registry (ECR)",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.1333902444,
+          "unblended_cost": 0.1333902444,
+          "usage_quantity": 1.3339024293,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon ElastiCache",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.714,
+          "unblended_cost": 0.714,
+          "usage_quantity": 42.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 7.2590338192,
+          "unblended_cost": 7.2590391323,
+          "usage_quantity": 370.8105422201,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "EC2 - Other",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 3.8896781549,
+          "unblended_cost": 3.8896781567,
+          "usage_quantity": 85.3254922737,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 53.5482684686,
+          "unblended_cost": 53.5482865258,
+          "usage_quantity": 299.4995395016,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Compute Cloud - Compute",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 1.382e-06,
+          "unblended_cost": 1.382e-06,
+          "usage_quantity": 0.0026163956,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 2.1,
+          "unblended_cost": 2.1,
+          "usage_quantity": 21.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Container Service for Kubernetes",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 2.1,
+          "unblended_cost": 2.1,
+          "usage_quantity": 21.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 6.72e-06,
+          "unblended_cost": 6.72e-06,
+          "usage_quantity": 0.0003074589,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic File System",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.19875702,
+          "unblended_cost": 0.19875702,
+          "usage_quantity": 0.6625234014,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 16.296926631,
+          "unblended_cost": 16.2970181263,
+          "usage_quantity": 674.5547584614,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Elastic Load Balancing",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.4725,
+          "unblended_cost": 0.4725,
+          "usage_quantity": 21.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 1.2454951691,
+          "unblended_cost": 1.2454951691,
+          "usage_quantity": 61.6131481195,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Relational Database Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 6.1091494115,
+          "unblended_cost": 6.1091494115,
+          "usage_quantity": 21.3442926297,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.0006612,
+          "unblended_cost": 0.0006612,
+          "usage_quantity": 3831.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Route 53",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.000188,
+          "unblended_cost": 0.000188,
+          "usage_quantity": 3660.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.008411678,
+          "unblended_cost": 0.0084116818,
+          "usage_quantity": 2363.2023020777,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Simple Storage Service",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.0044981183,
+          "unblended_cost": 0.0044981183,
+          "usage_quantity": 0.1955703612,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 10.025,
+          "unblended_cost": 10.025,
+          "usage_quantity": 2005.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "Amazon Virtual Private Cloud",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.1,
+          "unblended_cost": 0.1,
+          "usage_quantity": 20.0,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "Environment$",
+          "blended_cost": 0.7858384137,
+          "unblended_cost": 0.7876002832,
+          "usage_quantity": 2.6679260372,
+          "usage_unit": "N/A"
+        },
+        {
+          "service": "AmazonCloudWatch",
+          "secondary_dimension": "Environment$stage",
+          "blended_cost": 0.4699263848,
+          "unblended_cost": 0.4699263857,
+          "usage_quantity": 1.3498611916,
+          "usage_unit": "N/A"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_cost": 357.0638980010002,
+    "total_usage": 203597.06184413115,
+    "services": [
+      "Amazon EC2 Container Registry (ECR)",
+      "AWS WAF",
+      "Amazon DynamoDB",
+      "EC2 - Other",
+      "AWS Amplify",
+      "Amazon Simple Storage Service",
+      "Amazon Elastic File System",
+      "Amazon ElastiCache",
+      "Amazon Relational Database Service",
+      "AWS Lambda",
+      "AWS Cost Explorer",
+      "Amazon Elastic Container Service for Kubernetes",
+      "Amazon Elastic Load Balancing",
+      "AmazonCloudWatch",
+      "AWS Key Management Service",
+      "AWS Secrets Manager",
+      "AWS Backup",
+      "Amazon Virtual Private Cloud",
+      "Amazon Elastic Compute Cloud - Compute",
+      "Amazon Route 53"
+    ],
+    "time_periods": 3
+  }
+}

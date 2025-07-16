@@ -1,0 +1,101 @@
+{
+  "service_name": "AWS WAF",
+  "data_type": "service_usage",
+  "analysis_period": "10_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 10,
+    "start_date": "2025-07-06",
+    "end_date": "2025-07-16",
+    "description": "10 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "Global-RuleV2",
+      "blended_cost": 0.0967741944,
+      "unblended_cost": 0.0967741944,
+      "usage_quantity": 0.0967741944,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-06",
+      "secondary_dimension": "Global-WebACLV2",
+      "blended_cost": 0.16129032,
+      "unblended_cost": 0.16129032,
+      "usage_quantity": 0.032258064,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "Global-RuleV2",
+      "blended_cost": 0.0967741944,
+      "unblended_cost": 0.0967741944,
+      "usage_quantity": 0.0967741944,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-07",
+      "secondary_dimension": "Global-WebACLV2",
+      "blended_cost": 0.16129032,
+      "unblended_cost": 0.16129032,
+      "usage_quantity": 0.032258064,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "Global-RuleV2",
+      "blended_cost": 0.0967741944,
+      "unblended_cost": 0.0967741944,
+      "usage_quantity": 0.0967741944,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-08",
+      "secondary_dimension": "Global-WebACLV2",
+      "blended_cost": 0.16129032,
+      "unblended_cost": 0.16129032,
+      "usage_quantity": 0.032258064,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "Global-RuleV2",
+      "blended_cost": 0.0967741944,
+      "unblended_cost": 0.0967741944,
+      "usage_quantity": 0.0967741944,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-09",
+      "secondary_dimension": "Global-WebACLV2",
+      "blended_cost": 0.16129032,
+      "unblended_cost": 0.16129032,
+      "usage_quantity": 0.032258064,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "Global-RuleV2",
+      "blended_cost": 0.0967741944,
+      "unblended_cost": 0.0967741944,
+      "usage_quantity": 0.0967741944,
+      "usage_unit": "Months"
+    },
+    {
+      "date": "2025-07-10",
+      "secondary_dimension": "Global-WebACLV2",
+      "blended_cost": 0.16129032,
+      "unblended_cost": 0.16129032,
+      "usage_quantity": 0.032258064,
+      "usage_unit": "Months"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 1.290322572,
+    "total_usage": 0.6451612919999999,
+    "avg_period_cost": 0.1290322572,
+    "peak_usage": 0.0967741944,
+    "cost_trend": "increasing"
+  }
+}

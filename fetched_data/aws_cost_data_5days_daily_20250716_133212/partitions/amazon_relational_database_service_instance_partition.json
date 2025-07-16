@@ -1,0 +1,141 @@
+{
+  "service_name": "Amazon Relational Database Service",
+  "data_type": "service_instance",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.5935830258,
+      "unblended_cost": 0.5935830258,
+      "usage_quantity": 3.5491374366,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "db.t3.large",
+      "blended_cost": 6.96,
+      "unblended_cost": 6.96,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "db.t3.micro",
+      "blended_cost": 1.272,
+      "unblended_cost": 1.272,
+      "usage_quantity": 72.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.5935689865,
+      "unblended_cost": 0.5935689865,
+      "usage_quantity": 3.5488282855,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "db.t3.large",
+      "blended_cost": 6.96,
+      "unblended_cost": 6.96,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "db.t3.micro",
+      "blended_cost": 1.272,
+      "unblended_cost": 1.272,
+      "usage_quantity": 72.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.5935672351,
+      "unblended_cost": 0.5935672351,
+      "usage_quantity": 3.548788841,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "db.t3.large",
+      "blended_cost": 6.96,
+      "unblended_cost": 6.96,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "db.t3.micro",
+      "blended_cost": 1.272,
+      "unblended_cost": 1.272,
+      "usage_quantity": 72.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.5935701142,
+      "unblended_cost": 0.5935701142,
+      "usage_quantity": 3.5488523815,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "db.t3.large",
+      "blended_cost": 6.96,
+      "unblended_cost": 6.96,
+      "usage_quantity": 24.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "db.t3.micro",
+      "blended_cost": 1.272,
+      "unblended_cost": 1.272,
+      "usage_quantity": 72.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "NoInstanceType",
+      "blended_cost": 0.4946445806,
+      "unblended_cost": 0.4946445806,
+      "usage_quantity": 2.9574407492,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "db.t3.large",
+      "blended_cost": 5.8,
+      "unblended_cost": 5.8,
+      "usage_quantity": 20.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "db.t3.micro",
+      "blended_cost": 1.06,
+      "unblended_cost": 1.06,
+      "usage_quantity": 60.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 42.6569339422,
+    "total_usage": 481.1530476938,
+    "avg_period_cost": 2.8437955961466668,
+    "peak_usage": 72.0,
+    "cost_trend": "increasing"
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "AWS Amplify": {
+    "service_name": "AWS Amplify",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 0.0,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AWS Backup": {
+    "service_name": "AWS Backup",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 1.77e-06,
+        "avg_period_cost": 3.54e-07,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 3.1859999999999997e-06,
+        "avg_period_cost": 3.5399999999999997e-07,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 3.1859999999999997e-06,
+        "avg_period_cost": 3.5399999999999997e-07,
+        "cost_trend": "increasing"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 8.142e-06,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AWS Key Management Service": {
+    "service_name": "AWS Key Management Service",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 1.2903225600000001,
+        "avg_period_cost": 0.043010752000000006,
+        "cost_trend": "decreasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 2.544354798000001,
+        "avg_period_cost": 0.06057987614285717,
+        "cost_trend": "decreasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 2.544354798000001,
+        "avg_period_cost": 0.08481182660000003,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 6.379032156000003,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AWS Lambda": {
+    "service_name": "AWS Lambda",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 0.0,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AWS Secrets Manager": {
+    "service_name": "AWS Secrets Manager",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 2.387584176,
+        "avg_period_cost": 0.09550336704,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 4.707703997600001,
+        "avg_period_cost": 0.11769259994000003,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 4.7077039975999995,
+        "avg_period_cost": 0.23538519987999998,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 11.8029921712,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AWS WAF": {
+    "service_name": "AWS WAF",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 1.290322572,
+        "avg_period_cost": 0.1290322572,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 2.5483870797,
+        "avg_period_cost": 0.25483870796999997,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 2.5483870797,
+        "avg_period_cost": 0.25483870796999997,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 6.3870967314,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon DynamoDB": {
+    "service_name": "Amazon DynamoDB",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 0.0,
+        "avg_period_cost": 0.0,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 1.415e-07,
+        "avg_period_cost": 1.2863636363636363e-08,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 1.415e-07,
+        "avg_period_cost": 1.415e-08,
+        "cost_trend": "increasing"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 2.83e-07,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon EC2 Container Registry (ECR)": {
+    "service_name": "Amazon EC2 Container Registry (ECR)",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 6.682558044,
+        "avg_period_cost": 0.6682558044,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 13.198052136900003,
+        "avg_period_cost": 0.6599026068450001,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 13.1980521369,
+        "avg_period_cost": 0.659902606845,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 33.0786623178,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon ElastiCache": {
+    "service_name": "Amazon ElastiCache",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 4.08,
+        "avg_period_cost": 0.8160000000000001,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 8.058,
+        "avg_period_cost": 0.8058,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "instance",
+        "total_cost": 8.058,
+        "avg_period_cost": 0.8058,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 8.058,
+        "avg_period_cost": 0.8058,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 28.253999999999998,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "EC2 - Other": {
+    "service_name": "EC2 - Other",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 87.30561677139998,
+        "avg_period_cost": 0.16693234564321222,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 159.28832485570007,
+        "avg_period_cost": 1.991104060696251,
+        "cost_trend": "decreasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 159.2883248557,
+        "avg_period_cost": 7.964416242785001,
+        "cost_trend": "decreasing"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 405.88226648280005,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Elastic Compute Cloud - Compute": {
+    "service_name": "Amazon Elastic Compute Cloud - Compute",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 306.4967815201,
+        "avg_period_cost": 1.6567393595681081,
+        "cost_trend": "decreasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 605.2180250478999,
+        "avg_period_cost": 7.565225313098749,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "instance",
+        "total_cost": 605.2180250479,
+        "avg_period_cost": 6.724644722754444,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 605.2180250479,
+        "avg_period_cost": 30.260901252395,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 2122.1508566638,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Elastic Container Service for Kubernetes": {
+    "service_name": "Amazon Elastic Container Service for Kubernetes",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 23.999999999999996,
+        "avg_period_cost": 2.3999999999999995,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 47.39999999999999,
+        "avg_period_cost": 2.3699999999999997,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 47.39999999999999,
+        "avg_period_cost": 2.3699999999999997,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 118.79999999999998,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Elastic File System": {
+    "service_name": "Amazon Elastic File System",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 1.1357928000000002,
+        "avg_period_cost": 0.07571952000000001,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 2.2431907799999995,
+        "avg_period_cost": 0.22431907799999995,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 2.2431907799999995,
+        "avg_period_cost": 0.11215953899999997,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 5.622174359999999,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Elastic Load Balancing": {
+    "service_name": "Amazon Elastic Load Balancing",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 77.78199062089996,
+        "avg_period_cost": 0.12229872739135214,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 189.03254230750002,
+        "avg_period_cost": 3.150542371791667,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 189.03254230749997,
+        "avg_period_cost": 9.451627115374999,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 455.8470752359,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Relational Database Service": {
+    "service_name": "Amazon Relational Database Service",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 35.3022726636,
+        "avg_period_cost": 1.1031960207375,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 86.78477833129999,
+        "avg_period_cost": 4.339238916565,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "instance",
+        "total_cost": 86.7847783313,
+        "avg_period_cost": 2.892825944376667,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 86.78477833129999,
+        "avg_period_cost": 4.339238916565,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 295.6566076575,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Route 53": {
+    "service_name": "Amazon Route 53",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 0.0028068,
+        "avg_period_cost": 0.00035085,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 0.010156799999999999,
+        "avg_period_cost": 0.00101568,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 0.010156800000000002,
+        "avg_period_cost": 0.0005078400000000001,
+        "cost_trend": "increasing"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 0.0231204,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Simple Storage Service": {
+    "service_name": "Amazon Simple Storage Service",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 0.103215527,
+        "avg_period_cost": 0.0017202587833333334,
+        "cost_trend": "increasing"
+      },
+      {
+        "type": "region",
+        "total_cost": 0.18428191699999996,
+        "avg_period_cost": 0.0023326824936708854,
+        "cost_trend": "decreasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 0.184281917,
+        "avg_period_cost": 0.00921409585,
+        "cost_trend": "decreasing"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 0.47177936099999995,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "Amazon Virtual Private Cloud": {
+    "service_name": "Amazon Virtual Private Cloud",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 49.01935832999999,
+        "avg_period_cost": 1.0212366318749997,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 119.14435833000002,
+        "avg_period_cost": 1.4893044791250003,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 119.14435833,
+        "avg_period_cost": 5.9572179165,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 287.30807499,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AmazonCloudWatch": {
+    "service_name": "AmazonCloudWatch",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "usage",
+        "total_cost": 6.102537765999999,
+        "avg_period_cost": 0.15256344414999998,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "region",
+        "total_cost": 15.0286005606,
+        "avg_period_cost": 0.37571501401499996,
+        "cost_trend": "stable"
+      },
+      {
+        "type": "tag",
+        "total_cost": 15.028600560600001,
+        "avg_period_cost": 0.75143002803,
+        "cost_trend": "stable"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 36.1597388872,
+      "analysis_period": "10_days_daily"
+    }
+  },
+  "AWS Cost Explorer": {
+    "service_name": "AWS Cost Explorer",
+    "analysis_config": {
+      "granularity": "DAILY",
+      "period_days": 10,
+      "start_date": "2025-07-06",
+      "end_date": "2025-07-16",
+      "description": "10 days (daily granularity)"
+    },
+    "data_types": [
+      {
+        "type": "region",
+        "total_cost": 0.33999999999999997,
+        "avg_period_cost": 0.16999999999999998,
+        "cost_trend": "decreasing"
+      },
+      {
+        "type": "tag",
+        "total_cost": 0.33999999999999997,
+        "avg_period_cost": 0.16999999999999998,
+        "cost_trend": "decreasing"
+      }
+    ],
+    "combined_metrics": {
+      "total_cost_all_types": 0.6799999999999999,
+      "analysis_period": "10_days_daily"
+    }
+  }
+}

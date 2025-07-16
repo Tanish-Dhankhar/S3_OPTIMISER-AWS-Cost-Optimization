@@ -1,0 +1,69 @@
+{
+  "service_name": "AWS Lambda",
+  "data_type": "service_usage",
+  "analysis_period": "3_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 3,
+    "start_date": "2025-07-13",
+    "end_date": "2025-07-16",
+    "description": "3 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-Lambda-GB-Second",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 65.2145,
+      "usage_unit": "Lambda-GB-Second"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "APS1-Request",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1977.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-Lambda-GB-Second",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 61.270125,
+      "usage_unit": "Lambda-GB-Second"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "APS1-Request",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1944.0,
+      "usage_unit": "Requests"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-Lambda-GB-Second",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 54.554375,
+      "usage_unit": "Lambda-GB-Second"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "APS1-Request",
+      "blended_cost": 0.0,
+      "unblended_cost": 0.0,
+      "usage_quantity": 1767.0,
+      "usage_unit": "Requests"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.0,
+    "total_usage": 5869.039,
+    "avg_period_cost": 0.0,
+    "peak_usage": 1977.0,
+    "cost_trend": "stable"
+  }
+}

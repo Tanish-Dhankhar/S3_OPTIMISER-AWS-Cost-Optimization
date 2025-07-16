@@ -1,0 +1,61 @@
+{
+  "service_name": "Amazon Route 53",
+  "data_type": "service_region",
+  "analysis_period": "5_days_daily",
+  "analysis_config": {
+    "granularity": "DAILY",
+    "period_days": 5,
+    "start_date": "2025-07-11",
+    "end_date": "2025-07-16",
+    "description": "5 days (daily granularity)"
+  },
+  "time_series": [
+    {
+      "date": "2025-07-11",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0007848,
+      "unblended_cost": 0.0007848,
+      "usage_quantity": 8682.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-12",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0014316,
+      "unblended_cost": 0.0014316,
+      "usage_quantity": 9530.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-13",
+      "secondary_dimension": "global",
+      "blended_cost": 0.001884,
+      "unblended_cost": 0.001884,
+      "usage_quantity": 10885.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-14",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0016112,
+      "unblended_cost": 0.0016112,
+      "usage_quantity": 10808.0,
+      "usage_unit": "N/A"
+    },
+    {
+      "date": "2025-07-15",
+      "secondary_dimension": "global",
+      "blended_cost": 0.0008492,
+      "unblended_cost": 0.0008492,
+      "usage_quantity": 7491.0,
+      "usage_unit": "N/A"
+    }
+  ],
+  "metrics_summary": {
+    "total_cost": 0.0065608,
+    "total_usage": 47396.0,
+    "avg_period_cost": 0.0013121600000000001,
+    "peak_usage": 10885.0,
+    "cost_trend": "increasing"
+  }
+}
